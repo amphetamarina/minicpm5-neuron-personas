@@ -164,6 +164,9 @@ def batched_steered_generate(
                 add = delta_3d.expand(-1, h.shape[1], -1).clone()
                 add[:, 0, :] = 0
                 h2 = h + add
+            elif steer_positions == "gen_only" and h.shape[1] > 1:
+                h2 = h.clone()
+                h2[:, -1:, :] = h2[:, -1:, :] + delta_3d
             else:
                 h2 = h + delta_3d
             return (h2,) + out[1:] if isinstance(out, tuple) else h2

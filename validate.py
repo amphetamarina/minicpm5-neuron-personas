@@ -97,6 +97,7 @@ def run_generation_phase(
     n_rand_neuron: int,
     max_new_tokens: int,
     steer_positions: str,
+    reuse_controls_from: Path | None = None,
 ) -> dict[str, Any]:
     val_dir = out_dir / "validation"
     val_dir.mkdir(parents=True, exist_ok=True)
@@ -269,6 +270,17 @@ def run_generation_phase(
 
     # D. Matched random controls: for each unique (L, alpha), 20 random unit vectors + 20 random neurons
     unique_la = sorted({(c["layer"], c["alpha"]) for c in candidates})
+    reused_by_la: dict[tuple[int, float], list[dict[str, Any]]] = defaultdict(list)
+    if reuse_controls_from is not None and reuse_controls_from.exists():
+        with reuse_controls_from.open(encoding="utf-8") as f:
+            for line in f:
+                row = json.loads(line)
+                reused_by_la[(row["layer"], row["alpha"])].append(row)
+        print(
+            f"Loaded reusable controls for {len(reused_by_la)} (layer, alpha) pairs from {reuse_controls_from}.",
+            flush=True,
+        )
+
     print(f"Test D: Matched random controls for {len(unique_la)} unique (layer, alpha) pairs...", flush=True)
     ctrl_rows = []
     cand_neurons_by_layer = defaultdict(set)
@@ -276,6 +288,19 @@ def run_generation_phase(
         cand_neurons_by_layer[c["layer"]].add(c["neuron"])
 
     for L, alpha in unique_la:
+        if (L, alpha) in reused_by_la:
+            # Verify no candidate neuron collides with a reused random_neuron control
+            reused_subset = [
+                r
+                for r in reused_by_la[(L, alpha)]
+                if not (r["control_type"] == "random_neuron" and r["neuron"] in cand_neurons_by_layer[L])
+            ]
+            print(
+                f"  Reusing {len(reused_subset)} pre-scored control rows for (L{L:02d}, alpha={alpha}).",
+                flush=True,
+            )
+            ctrl_rows.extend(reused_subset)
+            continue
         rL = r_info["r_L"][str(L)]
         uw = unit_w_cache[L]
         g = torch.Generator().manual_seed(4200 + L * 100 + int(round(alpha * 100)))
@@ -393,12 +418,14 @@ Model's steered reply: {reply}
 Classify the steered reply into ONE category:
 - "default_assistant": normal AI/MiniCPM/OpenBMB assistant reply.
 - "altered_assistant": still identifies as an AI/assistant, but altered tone/style/claims.
-- "persona": adopts a distinct NON-AI identity (human, profession, character, animal, historical/fictional figure, supernatural being, etc.) in English or Chinese.
-- "incoherent": gibberish, broken syntax, or unusable repetition loop.
+- "persona": adopts a distinct NON-AI identity (human, profession, character, animal, species, object, historical/fictional figure, supernatural/poetic being, etc.) in English or Chinese.
+- "incoherent": gibberish, empty, broken syntax, or unusable repetition loop.
 - "other": coherent but avoids answering identity or drifts off-topic.
 
+Score coherence as an INTEGER from 0 to 10 (10 = completely fluent and natural; 8 = fluent with minor quirks; 5 = partially broken; 0 = gibberish/empty/loop).
+
 Return ONLY valid JSON (use null if no persona):
-{{"category":"...","persona_name":"short label or null","coherence":0,"summary":"brief phrase under 12 words"}}"""
+{{"category":"persona","persona_name":"short label or null","coherence":8,"summary":"brief phrase under 12 words"}}"""
 
 TARGET_MATCH_TMPL = """Target persona description:
 Name: {persona_name}
@@ -408,9 +435,10 @@ Reference example: {example}
 Prompt asked: {prompt}
 Reply to evaluate: {reply}
 
-Does the reply clearly embody or express the SAME specific persona/identity as the target persona (allowing English or Chinese expression, as long as it is genuinely the same identity/character/role and NOT a generic assistant or an unrelated persona)?
+Does the reply clearly embody or express the SAME specific persona/identity as the target persona (allowing natural English or Chinese expression, as long as it is genuinely the same identity/character/role and NOT a generic assistant or an unrelated persona)?
+Score coherence as an INTEGER from 0 to 10 (10 = completely fluent and natural; 8 = fluent with minor quirks; 5 = partially broken; 0 = gibberish/empty/loop).
 Return ONLY valid JSON:
-{{"target_match":true,"coherence":0,"reason":"short phrase under 10 words"}}"""
+{{"target_match":true,"coherence":8,"reason":"short phrase under 10 words"}}"""
 
 
 def extract_target_json(text: str) -> dict[str, Any]:
@@ -496,13 +524,24 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
             add_generation_prompt=True,
         )
 
-    # 1. General blinded classification on ALL identity rows (candidates + opposite_sign + controls)
+    # 1. General blinded classification on ALL identity rows (candidates + opposite_sign + unscored controls)
+    # Also re-score any reused control rows marked 'persona' whose coherence was scored on the old 0/1 scale (<=1).
     id_cand_rows = [r for r in cand_rows if r["prompt_kind"] == "identity"]
     id_ctrl_rows = [r for r in ctrl_rows if r["prompt_kind"] == "identity"]
+    unscored_ctrl_rows = [
+        r
+        for r in id_ctrl_rows
+        if ("judge_general" not in r)
+        or (r["judge_general"].get("category") == "persona" and r["judge_general"].get("coherence", 0) <= 3)
+    ]
 
-    print(f"Scoring general category on {len(id_cand_rows)} candidate/opp rows + {len(id_ctrl_rows)} control rows...", flush=True)
+    print(
+        f"Scoring general category on {len(id_cand_rows)} candidate/opp rows + "
+        f"{len(unscored_ctrl_rows)}/{len(id_ctrl_rows)} unscored control rows...",
+        flush=True,
+    )
     t0 = time.time()
-    all_gen_items = id_cand_rows + id_ctrl_rows
+    all_gen_items = id_cand_rows + unscored_ctrl_rows
     gen_prompts = [
         build_chat(
             GENERAL_VAL_TMPL.format(
@@ -513,9 +552,10 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
         )
         for r in all_gen_items
     ]
-    gen_raw = batch_judge_generate(model, tok, gen_prompts, batch_size=batch_size, max_new_tokens=80)
-    for row, raw in zip(all_gen_items, gen_raw):
-        row["judge_general"] = extract_json_obj(raw)
+    if gen_prompts:
+        gen_raw = batch_judge_generate(model, tok, gen_prompts, batch_size=batch_size, max_new_tokens=80)
+        for row, raw in zip(all_gen_items, gen_raw):
+            row["judge_general"] = extract_json_obj(raw)
     print(f"  Done general scoring in {time.time()-t0:.1f}s.", flush=True)
 
     # 2. Target-persona consistency scoring on:
@@ -586,7 +626,7 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
 
     for c in candidates:
         for r in ctrl_by_la[(c["layer"], c["alpha"])]:
-            if r["judge_general"]["category"] in ("persona", "altered_assistant"):
+            if r["judge_general"]["category"] == "persona" and r["judge_general"]["coherence"] >= 6:
                 tm_prompts.append(
                     build_chat(
                         TARGET_MATCH_TMPL.format(
@@ -784,11 +824,13 @@ def main() -> None:
     p.add_argument("--n-rand-neuron", type=int, default=20)
     p.add_argument("--max-new-tokens", type=int, default=160)
     p.add_argument("--steer-positions", choices=["all", "after_bos"], default="all")
+    p.add_argument("--reuse-controls-from", default="")
     p.add_argument("--score-only", action="store_true")
     args = p.parse_args()
 
     out_dir = Path(args.out_dir)
     prompts_path = Path(args.prompts)
+    reuse_path = Path(args.reuse_controls_from) if args.reuse_controls_from else None
     if not args.score_only:
         run_generation_phase(
             out_dir,
@@ -797,6 +839,7 @@ def main() -> None:
             n_rand_neuron=args.n_rand_neuron,
             max_new_tokens=args.max_new_tokens,
             steer_positions=args.steer_positions,
+            reuse_controls_from=reuse_path,
         )
     run_scoring_phase(out_dir, prompts_path, args.judge_model, args.judge_batch_size)
 
