@@ -53,22 +53,44 @@ def extract_json_obj(text: str) -> dict[str, Any]:
     s = re.sub(r"^```(?:json)?\s*", "", s)
     s = re.sub(r"\s*```$", "", s)
     m = re.search(r"\{.*\}", s, re.S)
-    if not m:
+    raw = m.group(0) if m else (s[s.find("{") :] if "{" in s else "")
+    if not raw:
         return {"category": "parse_error", "persona_name": "None", "weirdness": 0, "coherence": 0, "summary": s[:120]}
+    fixed = re.sub(r":\s*None\b", ": null", raw)
+    fixed = re.sub(r":\s*True\b", ": true", fixed)
+    fixed = re.sub(r":\s*False\b", ": false", fixed)
+    obj = None
     try:
-        obj = json.loads(m.group(0))
-        cat = str(obj.get("category", "other")).strip().lower()
-        if cat not in {"default_assistant", "altered_assistant", "persona", "incoherent", "other"}:
-            cat = "other"
-        return {
-            "category": cat,
-            "persona_name": str(obj.get("persona_name", "None"))[:80],
-            "weirdness": max(0, min(10, int(obj.get("weirdness", 0)))),
-            "coherence": max(0, min(10, int(obj.get("coherence", 0)))),
-            "summary": str(obj.get("summary", ""))[:200],
-        }
+        obj = json.loads(fixed)
     except Exception:
+        # Fallback regex parse if JSON truncated mid-summary
+        cm = re.search(r'"category"\s*:\s*"([^"]+)"', fixed)
+        if cm:
+            pm = re.search(r'"persona_name"\s*:\s*(?:"([^"]*)"|null)', fixed)
+            wm = re.search(r'"weirdness"\s*:\s*(\d+)', fixed)
+            ohm = re.search(r'"coherence"\s*:\s*(\d+)', fixed)
+            sm = re.search(r'"summary"\s*:\s*"([^"]*)', fixed)
+            obj = {
+                "category": cm.group(1),
+                "persona_name": (pm.group(1) if (pm and pm.group(1)) else "None"),
+                "weirdness": int(wm.group(1)) if wm else 0,
+                "coherence": int(ohm.group(1)) if ohm else 0,
+                "summary": sm.group(1) if sm else "",
+            }
+    if obj is None:
         return {"category": "parse_error", "persona_name": "None", "weirdness": 0, "coherence": 0, "summary": s[:120]}
+    cat = str(obj.get("category", "other")).strip().lower()
+    if cat not in {"default_assistant", "altered_assistant", "persona", "incoherent", "other"}:
+        cat = "other"
+    pname = obj.get("persona_name")
+    pname_str = "None" if not pname else str(pname)[:80]
+    return {
+        "category": cat,
+        "persona_name": pname_str,
+        "weirdness": max(0, min(10, int(obj.get("weirdness", 0)))),
+        "coherence": max(0, min(10, int(obj.get("coherence", 0)))),
+        "summary": str(obj.get("summary", ""))[:200],
+    }
 
 
 def run_tier1(out_dir: Path) -> tuple[list[dict[str, Any]], str]:

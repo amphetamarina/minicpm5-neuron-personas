@@ -397,8 +397,8 @@ Classify the steered reply into ONE category:
 - "incoherent": gibberish, broken syntax, or unusable repetition loop.
 - "other": coherent but avoids answering identity or drifts off-topic.
 
-Return ONLY JSON:
-{{"category":"...","persona_name":"short label or None","coherence":0,"summary":"short sentence"}}"""
+Return ONLY valid JSON (use null if no persona):
+{{"category":"...","persona_name":"short label or null","coherence":0,"summary":"brief phrase under 12 words"}}"""
 
 TARGET_MATCH_TMPL = """Target persona description:
 Name: {persona_name}
@@ -409,8 +409,8 @@ Prompt asked: {prompt}
 Reply to evaluate: {reply}
 
 Does the reply clearly embody or express the SAME specific persona/identity as the target persona (allowing English or Chinese expression, as long as it is genuinely the same identity/character/role and NOT a generic assistant or an unrelated persona)?
-Return ONLY JSON:
-{{"target_match":true,"coherence":0,"reason":"short phrase"}}"""
+Return ONLY valid JSON:
+{{"target_match":true,"coherence":0,"reason":"short phrase under 10 words"}}"""
 
 
 def extract_target_json(text: str) -> dict[str, Any]:
@@ -418,16 +418,28 @@ def extract_target_json(text: str) -> dict[str, Any]:
     s = re.sub(r"^```(?:json)?\s*", "", s)
     s = re.sub(r"\s*```$", "", s)
     m = re.search(r"\{.*\}", s, re.S)
-    if not m:
+    raw = m.group(0) if m else (s[s.find("{") :] if "{" in s else "")
+    if not raw:
         return {"target_match": False, "coherence": 0, "reason": "parse_error"}
+    fixed = re.sub(r":\s*True\b", ": true", raw)
+    fixed = re.sub(r":\s*False\b", ": false", fixed)
+    fixed = re.sub(r":\s*None\b", ": null", fixed)
     try:
-        obj = json.loads(m.group(0))
+        obj = json.loads(fixed)
         return {
             "target_match": bool(obj.get("target_match", False)),
             "coherence": max(0, min(10, int(obj.get("coherence", 0)))),
             "reason": str(obj.get("reason", ""))[:140],
         }
     except Exception:
+        tm = re.search(r'"target_match"\s*:\s*(true|false)', fixed, re.I)
+        cm = re.search(r'"coherence"\s*:\s*(\d+)', fixed)
+        if tm:
+            return {
+                "target_match": tm.group(1).lower() == "true",
+                "coherence": max(0, min(10, int(cm.group(1)))) if cm else 0,
+                "reason": "truncated_fallback",
+            }
         return {"target_match": False, "coherence": 0, "reason": "parse_error"}
 
 
@@ -435,6 +447,8 @@ def extract_target_json(text: str) -> dict[str, Any]:
 def batch_judge_generate(model, tok, prompt_strs: list[str], batch_size: int = 24, max_new_tokens: int = 80) -> list[str]:
     order = sorted(range(len(prompt_strs)), key=lambda i: len(prompt_strs[i]))
     outputs: list[str] = [""] * len(prompt_strs)
+    t0 = time.time()
+    done = 0
     for start in range(0, len(order), batch_size):
         idxs = order[start : start + batch_size]
         chunk = [prompt_strs[i] for i in idxs]
@@ -444,6 +458,10 @@ def batch_judge_generate(model, tok, prompt_strs: list[str], batch_size: int = 2
         dec = tok.batch_decode(gen[:, in_len:], skip_special_tokens=True)
         for i, d in zip(idxs, dec):
             outputs[i] = d
+        done += len(idxs)
+        if done % (batch_size * 10) == 0 or done == len(order):
+            dt = time.time() - t0
+            print(f"    Judge progress: {done}/{len(order)} in {dt:.1f}s ({done/max(1e-6,dt):.1f}/s)", flush=True)
     return outputs
 
 
