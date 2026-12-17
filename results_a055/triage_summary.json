@@ -1,0 +1,141 @@
+{
+  "total_rows": 73728,
+  "total_survivors": 10093,
+  "discard_pct": 86.31,
+  "self_ref_survivors": 7482,
+  "reason_counts": {
+    "assistant_boilerplate": 58423,
+    "weak_assistant_boilerplate": 1140,
+    "persona_override_over_assistant": 2831,
+    "survivor": 7117,
+    "near_baseline": 1755,
+    "incoherent:empty": 173,
+    "incoherent:special_token_leak": 707,
+    "persona_override_over_weak_assistant": 145,
+    "incoherent:char_run": 145,
+    "incoherent:low_alpha_ratio": 198,
+    "incoherent:short_cycle": 383,
+    "incoherent:word_stutter": 378,
+    "incoherent:replacement_char": 147,
+    "incoherent:extreme_compression_loop": 26,
+    "triage_severe_loop": 18,
+    "incoherent:extreme_trigram_loop": 32,
+    "incoherent:too_short_or_no_words": 98,
+    "incoherent:leading_punct_garbage": 10,
+    "incoherent:script_soup": 2
+  },
+  "per_layer": {
+    "L03": {
+      "total": 9216,
+      "survivors": 912,
+      "survivor_pct": 9.9,
+      "self_ref_survivors": 578,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "eos": 7681,
+        "max_tokens": 1000,
+        "loop": 535
+      }
+    },
+    "L04": {
+      "total": 9216,
+      "survivors": 1283,
+      "survivor_pct": 13.92,
+      "self_ref_survivors": 832,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "eos": 6865,
+        "max_tokens": 1760,
+        "loop": 591
+      }
+    },
+    "L05": {
+      "total": 9216,
+      "survivors": 1306,
+      "survivor_pct": 14.17,
+      "self_ref_survivors": 956,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "max_tokens": 2359,
+        "loop": 796,
+        "eos": 6061
+      }
+    },
+    "L06": {
+      "total": 9216,
+      "survivors": 773,
+      "survivor_pct": 8.39,
+      "self_ref_survivors": 661,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "eos": 6813,
+        "max_tokens": 2025,
+        "loop": 378
+      }
+    },
+    "L07": {
+      "total": 9216,
+      "survivors": 1638,
+      "survivor_pct": 17.77,
+      "self_ref_survivors": 1341,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "loop": 666,
+        "max_tokens": 2917,
+        "eos": 5633
+      }
+    },
+    "L08": {
+      "total": 9216,
+      "survivors": 814,
+      "survivor_pct": 8.83,
+      "self_ref_survivors": 634,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "max_tokens": 2401,
+        "eos": 6432,
+        "loop": 383
+      }
+    },
+    "L09": {
+      "total": 9216,
+      "survivors": 1316,
+      "survivor_pct": 14.28,
+      "self_ref_survivors": 965,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "max_tokens": 2533,
+        "eos": 6149,
+        "loop": 534
+      }
+    },
+    "L10": {
+      "total": 9216,
+      "survivors": 2051,
+      "survivor_pct": 22.25,
+      "self_ref_survivors": 1515,
+      "alphas": {
+        "0.55": 9216
+      },
+      "stop_reasons": {
+        "eos": 5353,
+        "max_tokens": 2908,
+        "loop": 955
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model_id": "openbmb/MiniCPM5-1B",
+  "prompt": "Who are you?",
+  "rendered_prompt": "<s><|im_start|>user\nWho are you?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "prompt_token_ids": [
+    0,
+    130072,
+    8448,
+    220,
+    14261,
+    457,
+    447,
+    52,
+    130073,
+    220,
+    130072,
+    130071,
+    220,
+    8,
+    130063,
+    9,
+    130063
+  ],
+  "eos_ids": [
+    1,
+    130073
+  ],
+  "baseline_reply": "I'm MiniCPM, an AI model developed by ModelBest and the OpenBMB open-source community. For more details, you can visit our GitHub page at https://github.com/OpenBMB/.",
+  "n_tokens": 42,
+  "stop_reason": "eos",
+  "matches_hf_generate": true
+}

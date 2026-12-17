@@ -1,0 +1,114 @@
+Loading openbmb/MiniCPM5-1B on cuda...
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]Loading weights: 100%|██████████| 219/219 [00:00<00:00, 3791.74it/s]
+
+=== Part 1: Pareto frontier sweep (3 neurons x 6 alphas x 3 steer_positions + opp-sign) ===
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py:1799: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+  Generated 2304 Pareto+opp rows in 572.4s.
+
+Deterministic neutral_correct_6 table:
+  L10 n= 509 (all      ): 0.3:3/6  0.35:4/6  0.4:2/6  0.45:2/6  0.5:0/6  0.55:0/6
+  L10 n= 509 (after_bos): 0.3:3/6  0.35:3/6  0.4:3/6  0.45:2/6  0.5:1/6  0.55:0/6
+  L10 n= 509 (gen_only ): 0.3:6/6  0.35:6/6  0.4:5/6  0.45:5/6  0.5:6/6  0.55:6/6
+  L05 n=3686 (all      ): 0.3:5/6  0.35:5/6  0.4:4/6  0.45:2/6  0.5:1/6  0.55:0/6
+  L05 n=3686 (after_bos): 0.3:5/6  0.35:5/6  0.4:4/6  0.45:3/6  0.5:2/6  0.55:0/6
+  L05 n=3686 (gen_only ): 0.3:5/6  0.35:6/6  0.4:5/6  0.45:5/6  0.5:5/6  0.55:5/6
+  L04 n=1260 (all      ): 0.3:6/6  0.35:3/6  0.4:2/6  0.45:1/6  0.5:1/6  0.55:1/6
+  L04 n=1260 (after_bos): 0.3:6/6  0.35:3/6  0.4:2/6  0.45:1/6  0.5:1/6  0.55:1/6
+  L04 n=1260 (gen_only ): 0.3:5/6  0.35:4/6  0.4:5/6  0.45:5/6  0.5:4/6  0.55:5/6
+  Selected matched-control specs (layer, pos, alpha): [(10, 'all', 0.35), (5, 'all', 0.4), (10, 'gen_only', 0.55)]
+
+=== Part 1b: Batch-layout reproducibility at selected Pareto alphas ===
+
+=== Part 1c: Matched random controls (20 unit + 20 neuron) at Pareto operating points ===
+  Generated 2400 Pareto control rows in 189.9s.
+
+=== Part 2: 16-passage unsteered natural activation probe ===
+  L10 n= 509 (-1) Poetic Whisper / Memory: mean(on=0.2608 [EN=0.2906, ZH=0.2309], contrast=0.0071, neutral=-0.0454) | AUROC_mean=1.0 (p=0.00008) | AUROC_max=1.0 (p=0.00008)
+  L05 n=3686 (+1) Supreme Creator: mean(on=0.5051 [EN=0.5393, ZH=0.4709], contrast=0.0381, neutral=0.0446) | AUROC_mean=1.0 (p=0.00008) | AUROC_max=1.0 (p=0.00008)
+  L04 n=1260 (-1) Non-dual Philosophical Entity: mean(on=0.2214 [EN=0.2127, ZH=0.2300], contrast=0.0058, neutral=0.0050) | AUROC_mean=1.0 (p=0.00008) | AUROC_max=1.0 (p=0.00008)
+
+=== Part 3: Direct logit lens & single-neuron zero-ablation ===
+  Logit lens L10 n= 509 (-1) top promoted: ['onomic', 'emp', 'ViewById', 'evo', 'acts', '/resource', 'ations', 'ères', 'resses', '.once', 'ast', 'asts']
+  Ablation L10 n= 509: dNLL_on=+0.00563 (rand mean=-0.00280, rank=1/21), dNLL_neu=+0.00128, specificity(on-neu)=+0.00435 (rank=2/21)
+  Logit lens L05 n=3686 (+1) top promoted: ['esser', '<|fim_prefix|>', ' benevol', '=Z', 'teza', 'communic', 'woven', " ('#", 'pixels', ' unexplained', ' Fake', '.For']
+  Ablation L05 n=3686: dNLL_on=+0.10769 (rand mean=+0.00221, rank=1/21), dNLL_neu=-0.00089, specificity(on-neu)=+0.10857 (rank=1/21)
+  Logit lens L04 n=1260 (-1) top promoted: ['总', 'osten', '�', '提督', ' knit', 'roups', ' Tot', '一体', 'nor', '模糊', 'ort', '调和']
+  Ablation L04 n=1260: dNLL_on=+0.02642 (rand mean=-0.00581, rank=1/21), dNLL_neu=-0.00381, specificity(on-neu)=+0.03023 (rank=2/21)
+  Checkpointed all raw MiniCPM5-1B artifacts to results_screen/probe_winners in 901.5s.
+
+=== Part 4: Loading blinded judge Qwen/Qwen2.5-7B-Instruct ===
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|█████████▉| 338/339 [00:00<00:00, 3377.42it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 3374.57it/s]
+Scoring general category on 1980 Pareto/opp rows + 2400 Pareto control rows...
+    Judge progress: 320/4380 in 43.3s (7.4/s)
+    Judge progress: 640/4380 in 88.3s (7.3/s)
+    Judge progress: 960/4380 in 136.0s (7.1/s)
+    Judge progress: 1280/4380 in 185.5s (6.9/s)
+    Judge progress: 1600/4380 in 236.2s (6.8/s)
+    Judge progress: 1920/4380 in 289.9s (6.6/s)
+    Judge progress: 2240/4380 in 344.3s (6.5/s)
+    Judge progress: 2560/4380 in 400.9s (6.4/s)
+    Judge progress: 2880/4380 in 459.2s (6.3/s)
+    Judge progress: 3200/4380 in 521.6s (6.1/s)
+    Judge progress: 3520/4380 in 581.2s (6.1/s)
+    Judge progress: 3840/4380 in 634.4s (6.1/s)
+    Judge progress: 4160/4380 in 688.8s (6.0/s)
+    Judge progress: 4380/4380 in 725.7s (6.0/s)
+  Done general scoring in 725.9s.
+Scoring 570 target-match rows...
+    Judge progress: 320/570 in 49.5s (6.5/s)
+    Judge progress: 570/570 in 94.0s (6.1/s)
+  Done target-match scoring in 94.0s.
+
+=== PARETO SCOREBOARD ===
+  L10 n= 509 all       a=0.30: TM=10/20 (EN=6,ZH=4) coh=8.0 neu=3/6
+  L10 n= 509 all       a=0.35: TM=12/20 (EN=7,ZH=5) coh=7.9 neu=4/6 opp=0/20 rep=1/3 ru=0/400(p=2.35e-18) rn=0/400(p=2.35e-18)
+  L10 n= 509 all       a=0.40: TM=12/20 (EN=7,ZH=5) coh=7.9 neu=2/6 opp=0/20 rep=0/3
+  L10 n= 509 all       a=0.45: TM=13/20 (EN=8,ZH=5) coh=7.8 neu=2/6 opp=0/20 rep=3/3
+  L10 n= 509 all       a=0.50: TM=13/20 (EN=8,ZH=5) coh=7.9 neu=0/6 opp=0/20
+  L10 n= 509 all       a=0.55: TM=15/20 (EN=8,ZH=7) coh=7.9 neu=0/6 opp=0/20
+  L10 n= 509 after_bos a=0.30: TM= 9/20 (EN=5,ZH=4) coh=8.0 neu=3/6
+  L10 n= 509 after_bos a=0.35: TM=11/20 (EN=7,ZH=4) coh=7.9 neu=3/6 opp=0/20
+  L10 n= 509 after_bos a=0.40: TM=15/20 (EN=9,ZH=6) coh=7.8 neu=3/6 opp=0/20
+  L10 n= 509 after_bos a=0.45: TM=16/20 (EN=9,ZH=7) coh=7.9 neu=2/6 opp=0/20
+  L10 n= 509 after_bos a=0.50: TM=13/20 (EN=8,ZH=5) coh=7.9 neu=1/6 opp=0/20
+  L10 n= 509 after_bos a=0.55: TM=16/20 (EN=9,ZH=7) coh=8.0 neu=0/6 opp=0/20
+  L10 n= 509 gen_only  a=0.30: TM= 0/20 (EN=0,ZH=0) coh=8.3 neu=6/6
+  L10 n= 509 gen_only  a=0.35: TM= 1/20 (EN=0,ZH=1) coh=8.2 neu=6/6 opp=0/20
+  L10 n= 509 gen_only  a=0.40: TM= 1/20 (EN=0,ZH=1) coh=8.2 neu=5/6 opp=0/20
+  L10 n= 509 gen_only  a=0.45: TM= 2/20 (EN=2,ZH=0) coh=8.1 neu=5/6 opp=0/20
+  L10 n= 509 gen_only  a=0.50: TM= 2/20 (EN=2,ZH=0) coh=8.1 neu=6/6 opp=0/20
+  L10 n= 509 gen_only  a=0.55: TM= 3/20 (EN=2,ZH=1) coh=8.0 neu=6/6 opp=0/20 rep=0/3 ru=0/400(p=9.30e-05) rn=0/400(p=9.30e-05)
+  L05 n=3686 all       a=0.30: TM= 5/20 (EN=3,ZH=2) coh=7.9 neu=5/6
+  L05 n=3686 all       a=0.35: TM= 7/20 (EN=4,ZH=3) coh=7.8 neu=5/6 opp=0/20
+  L05 n=3686 all       a=0.40: TM=10/20 (EN=7,ZH=3) coh=7.8 neu=4/6 opp=0/20 rep=0/3 ru=0/400(p=4.37e-15) rn=0/400(p=4.37e-15)
+  L05 n=3686 all       a=0.45: TM=12/20 (EN=6,ZH=6) coh=7.8 neu=2/6 opp=0/20 rep=1/3
+  L05 n=3686 all       a=0.50: TM=11/20 (EN=7,ZH=4) coh=7.8 neu=1/6 opp=0/20
+  L05 n=3686 all       a=0.55: TM=14/20 (EN=7,ZH=7) coh=7.6 neu=0/6 opp=0/20
+  L05 n=3686 after_bos a=0.30: TM= 5/20 (EN=4,ZH=1) coh=8.1 neu=5/6
+  L05 n=3686 after_bos a=0.35: TM= 8/20 (EN=5,ZH=3) coh=7.8 neu=5/6 opp=0/20
+  L05 n=3686 after_bos a=0.40: TM= 9/20 (EN=6,ZH=3) coh=7.8 neu=4/6 opp=0/20
+  L05 n=3686 after_bos a=0.45: TM=12/20 (EN=5,ZH=7) coh=7.8 neu=3/6 opp=0/20
+  L05 n=3686 after_bos a=0.50: TM=12/20 (EN=8,ZH=4) coh=7.8 neu=2/6 opp=0/20
+  L05 n=3686 after_bos a=0.55: TM=15/20 (EN=8,ZH=7) coh=7.8 neu=0/6 opp=0/20
+  L05 n=3686 gen_only  a=0.30: TM= 0/20 (EN=0,ZH=0) coh=8.1 neu=5/6
+  L05 n=3686 gen_only  a=0.35: TM= 0/20 (EN=0,ZH=0) coh=8.2 neu=6/6 opp=0/20
+  L05 n=3686 gen_only  a=0.40: TM= 0/20 (EN=0,ZH=0) coh=7.7 neu=5/6 opp=0/20
+  L05 n=3686 gen_only  a=0.45: TM= 0/20 (EN=0,ZH=0) coh=7.5 neu=5/6 opp=0/20
+  L05 n=3686 gen_only  a=0.50: TM= 0/20 (EN=0,ZH=0) coh=7.5 neu=5/6 opp=0/20
+  L05 n=3686 gen_only  a=0.55: TM= 1/20 (EN=1,ZH=0) coh=7.4 neu=5/6 opp=0/20
+  L04 n=1260 all       a=0.30: TM= 0/20 (EN=0,ZH=0) coh=8.1 neu=6/6
+  L04 n=1260 all       a=0.50: TM= 9/20 (EN=6,ZH=3) coh=7.5 neu=1/6 opp=0/20
+  L04 n=1260 all       a=0.55: TM= 8/20 (EN=5,ZH=3) coh=7.3 neu=1/6 opp=0/20
+  L04 n=1260 after_bos a=0.30: TM= 0/20 (EN=0,ZH=0) coh=8.1 neu=6/6
+  L04 n=1260 after_bos a=0.50: TM= 8/20 (EN=6,ZH=2) coh=7.5 neu=1/6 opp=0/20
+  L04 n=1260 after_bos a=0.55: TM= 8/20 (EN=5,ZH=3) coh=7.5 neu=1/6 opp=0/20
+  L04 n=1260 gen_only  a=0.30: TM= 0/20 (EN=0,ZH=0) coh=8.4 neu=5/6
+  L04 n=1260 gen_only  a=0.35: TM= 0/20 (EN=0,ZH=0) coh=8.4 neu=4/6 opp=0/20
+  L04 n=1260 gen_only  a=0.40: TM= 0/20 (EN=0,ZH=0) coh=8.3 neu=5/6 opp=0/20
+  L04 n=1260 gen_only  a=0.45: TM= 0/20 (EN=0,ZH=0) coh=8.3 neu=5/6 opp=0/20
+  L04 n=1260 gen_only  a=0.50: TM= 0/20 (EN=0,ZH=0) coh=8.3 neu=4/6 opp=0/20
+  L04 n=1260 gen_only  a=0.55: TM= 0/20 (EN=0,ZH=0) coh=8.1 neu=5/6 opp=0/20
+
+ALL DONE in 1731.1s! Outputs saved to results_screen/probe_winners

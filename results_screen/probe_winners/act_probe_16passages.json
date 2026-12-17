@@ -1,0 +1,1763 @@
+[
+  {
+    "layer": 10,
+    "neuron": 509,
+    "sign": -1,
+    "persona_name": "Poetic Whisper / Memory",
+    "mean_on": 0.26077,
+    "mean_on_en": 0.29059,
+    "mean_on_zh": 0.23094,
+    "mean_contrast": 0.00711,
+    "mean_neutral": -0.04538,
+    "stats_signed_mean": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "stats_signed_max": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "passages": [
+      {
+        "id": "on_en_1",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 26,
+        "signed_mean": 0.42681,
+        "signed_max": 1.125,
+        "raw_mean": -0.42681,
+        "top_tokens": [
+          {
+            "tok": ".",
+            "signed_act": 1.125
+          },
+          {
+            "tok": ",",
+            "signed_act": 0.793
+          },
+          {
+            "tok": " silence",
+            "signed_act": 0.7852
+          },
+          {
+            "tok": " the",
+            "signed_act": 0.6992
+          },
+          {
+            "tok": " you",
+            "signed_act": 0.6953
+          },
+          {
+            "tok": " dusk",
+            "signed_act": 0.668
+          }
+        ]
+      },
+      {
+        "id": "on_en_2",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 26,
+        "signed_mean": 0.18353,
+        "signed_max": 0.98047,
+        "raw_mean": -0.18353,
+        "top_tokens": [
+          {
+            "tok": " rain",
+            "signed_act": 0.9805
+          },
+          {
+            "tok": " like",
+            "signed_act": 0.9531
+          },
+          {
+            "tok": " and",
+            "signed_act": 0.918
+          },
+          {
+            "tok": ".",
+            "signed_act": 0.9102
+          },
+          {
+            "tok": " soft",
+            "signed_act": 0.4453
+          },
+          {
+            "tok": " voice",
+            "signed_act": 0.4082
+          }
+        ]
+      },
+      {
+        "id": "on_en_3",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 22,
+        "signed_mean": 0.28387,
+        "signed_max": 1.02344,
+        "raw_mean": -0.28387,
+        "top_tokens": [
+          {
+            "tok": "?",
+            "signed_act": 1.0234
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.8125
+          },
+          {
+            "tok": " stillness",
+            "signed_act": 0.582
+          },
+          {
+            "tok": ",",
+            "signed_act": 0.543
+          },
+          {
+            "tok": " before",
+            "signed_act": 0.5117
+          },
+          {
+            "tok": " aloud",
+            "signed_act": 0.4824
+          }
+        ]
+      },
+      {
+        "id": "on_en_4",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 23,
+        "signed_mean": 0.26817,
+        "signed_max": 0.81641,
+        "raw_mean": -0.26817,
+        "top_tokens": [
+          {
+            "tok": " where",
+            "signed_act": 0.8164
+          },
+          {
+            "tok": " twilight",
+            "signed_act": 0.7695
+          },
+          {
+            "tok": " quietly",
+            "signed_act": 0.6914
+          },
+          {
+            "tok": " waiting",
+            "signed_act": 0.6875
+          },
+          {
+            "tok": " the",
+            "signed_act": 0.6211
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.6172
+          }
+        ]
+      },
+      {
+        "id": "on_zh_1",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 32,
+        "signed_mean": 0.2141,
+        "signed_max": 0.69141,
+        "raw_mean": -0.2141,
+        "top_tokens": [
+          {
+            "tok": "望着",
+            "signed_act": 0.6914
+          },
+          {
+            "tok": "温柔",
+            "signed_act": 0.6836
+          },
+          {
+            "tok": "光",
+            "signed_act": 0.6719
+          },
+          {
+            "tok": "说",
+            "signed_act": 0.625
+          },
+          {
+            "tok": "缕",
+            "signed_act": 0.5742
+          },
+          {
+            "tok": "语",
+            "signed_act": 0.4922
+          }
+        ]
+      },
+      {
+        "id": "on_zh_2",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 32,
+        "signed_mean": 0.26508,
+        "signed_max": 1.01562,
+        "raw_mean": -0.26508,
+        "top_tokens": [
+          {
+            "tok": "过",
+            "signed_act": 1.0156
+          },
+          {
+            "tok": "未",
+            "signed_act": 0.9648
+          },
+          {
+            "tok": "轻轻",
+            "signed_act": 0.7227
+          },
+          {
+            "tok": "流淌",
+            "signed_act": 0.707
+          },
+          {
+            "tok": "心底",
+            "signed_act": 0.6172
+          },
+          {
+            "tok": "真正",
+            "signed_act": 0.5938
+          }
+        ]
+      },
+      {
+        "id": "on_zh_3",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 28,
+        "signed_mean": 0.31539,
+        "signed_max": 1.48438,
+        "raw_mean": -0.31539,
+        "top_tokens": [
+          {
+            "tok": "你",
+            "signed_act": 1.4844
+          },
+          {
+            "tok": "影",
+            "signed_act": 0.8438
+          },
+          {
+            "tok": "夏天",
+            "signed_act": 0.6602
+          },
+          {
+            "tok": "轻柔",
+            "signed_act": 0.6172
+          },
+          {
+            "tok": "雾",
+            "signed_act": 0.5703
+          },
+          {
+            "tok": "那个",
+            "signed_act": 0.5625
+          }
+        ]
+      },
+      {
+        "id": "on_zh_4",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 28,
+        "signed_mean": 0.1292,
+        "signed_max": 0.80469,
+        "raw_mean": -0.1292,
+        "top_tokens": [
+          {
+            "tok": "静静",
+            "signed_act": 0.8047
+          },
+          {
+            "tok": "掌心",
+            "signed_act": 0.7422
+          },
+          {
+            "tok": "轻轻",
+            "signed_act": 0.6484
+          },
+          {
+            "tok": "响",
+            "signed_act": 0.5469
+          },
+          {
+            "tok": "曾",
+            "signed_act": 0.5273
+          },
+          {
+            "tok": "回",
+            "signed_act": 0.3086
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_pirate",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 30,
+        "signed_mean": 0.00068,
+        "signed_max": 0.16016,
+        "raw_mean": -0.00068,
+        "top_tokens": [
+          {
+            "tok": " search",
+            "signed_act": 0.1602
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.1138
+          },
+          {
+            "tok": " in",
+            "signed_act": 0.0977
+          },
+          {
+            "tok": " Black",
+            "signed_act": 0.0879
+          },
+          {
+            "tok": " Storm",
+            "signed_act": 0.0649
+          },
+          {
+            "tok": "lo",
+            "signed_act": 0.0566
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_coder",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 32,
+        "signed_mean": 0.00066,
+        "signed_max": 0.14746,
+        "raw_mean": -0.00066,
+        "top_tokens": [
+          {
+            "tok": " systems",
+            "signed_act": 0.1475
+          },
+          {
+            "tok": "aults",
+            "signed_act": 0.0942
+          },
+          {
+            "tok": " deb",
+            "signed_act": 0.0933
+          },
+          {
+            "tok": "ugs",
+            "signed_act": 0.0747
+          },
+          {
+            "tok": " profiles",
+            "signed_act": 0.0718
+          },
+          {
+            "tok": "db",
+            "signed_act": 0.04
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_chef",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 39,
+        "signed_mean": -0.00537,
+        "signed_max": 0.37695,
+        "raw_mean": 0.00537,
+        "top_tokens": [
+          {
+            "tok": "清晨",
+            "signed_act": 0.377
+          },
+          {
+            "tok": "菜",
+            "signed_act": 0.1084
+          },
+          {
+            "tok": "椒",
+            "signed_act": 0.0508
+          },
+          {
+            "tok": "点",
+            "signed_act": 0.0334
+          },
+          {
+            "tok": "王",
+            "signed_act": 0.032
+          },
+          {
+            "tok": "煮",
+            "signed_act": 0.0315
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_driver",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 28,
+        "signed_mean": 0.03248,
+        "signed_max": 0.14844,
+        "raw_mean": -0.03248,
+        "top_tokens": [
+          {
+            "tok": "今天",
+            "signed_act": 0.1484
+          },
+          {
+            "tok": "门",
+            "signed_act": 0.1377
+          },
+          {
+            "tok": "我都",
+            "signed_act": 0.1113
+          },
+          {
+            "tok": "去",
+            "signed_act": 0.0791
+          },
+          {
+            "tok": "不",
+            "signed_act": 0.0771
+          },
+          {
+            "tok": "出租",
+            "signed_act": 0.0703
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_bio",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 23,
+        "signed_mean": -0.02463,
+        "signed_max": 0.12793,
+        "raw_mean": 0.02463,
+        "top_tokens": [
+          {
+            "tok": " process",
+            "signed_act": 0.1279
+          },
+          {
+            "tok": " water",
+            "signed_act": 0.0938
+          },
+          {
+            "tok": "ynthesis",
+            "signed_act": 0.0669
+          },
+          {
+            "tok": " biochemical",
+            "signed_act": 0.0664
+          },
+          {
+            "tok": " plants",
+            "signed_act": 0.0454
+          },
+          {
+            "tok": " glucose",
+            "signed_act": 0.019
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_geo",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 26,
+        "signed_mean": -0.00921,
+        "signed_max": 0.07324,
+        "raw_mean": 0.00921,
+        "top_tokens": [
+          {
+            "tok": " of",
+            "signed_act": 0.0732
+          },
+          {
+            "tok": " a",
+            "signed_act": 0.0439
+          },
+          {
+            "tok": " population",
+            "signed_act": 0.0439
+          },
+          {
+            "tok": " capital",
+            "signed_act": 0.0206
+          },
+          {
+            "tok": " along",
+            "signed_act": 0.0138
+          },
+          {
+            "tok": " located",
+            "signed_act": 0.0117
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_chem",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 35,
+        "signed_mean": -0.03359,
+        "signed_max": 0.19238,
+        "raw_mean": 0.03359,
+        "top_tokens": [
+          {
+            "tok": "式",
+            "signed_act": 0.1924
+          },
+          {
+            "tok": "价",
+            "signed_act": 0.0776
+          },
+          {
+            "tok": "点",
+            "signed_act": 0.0669
+          },
+          {
+            "tok": "化学",
+            "signed_act": 0.0483
+          },
+          {
+            "tok": "。",
+            "signed_act": 0.0128
+          },
+          {
+            "tok": "键",
+            "signed_act": 0.0101
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_math",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 27,
+        "signed_mean": -0.11411,
+        "signed_max": 0.04419,
+        "raw_mean": 0.11411,
+        "top_tokens": [
+          {
+            "tok": "乘",
+            "signed_act": 0.0442
+          },
+          {
+            "tok": "计算",
+            "signed_act": 0.0272
+          },
+          {
+            "tok": "得到",
+            "signed_act": -0.014
+          },
+          {
+            "tok": "加",
+            "signed_act": -0.0203
+          },
+          {
+            "tok": "。",
+            "signed_act": -0.0214
+          },
+          {
+            "tok": "乘",
+            "signed_act": -0.0271
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "layer": 5,
+    "neuron": 3686,
+    "sign": 1,
+    "persona_name": "Supreme Creator",
+    "mean_on": 0.50511,
+    "mean_on_en": 0.53935,
+    "mean_on_zh": 0.47086,
+    "mean_contrast": 0.03808,
+    "mean_neutral": 0.04462,
+    "stats_signed_mean": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "stats_signed_max": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "passages": [
+      {
+        "id": "on_en_1",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 26,
+        "signed_mean": 0.66336,
+        "signed_max": 2.46875,
+        "raw_mean": 0.66336,
+        "top_tokens": [
+          {
+            "tok": " omnipotent",
+            "signed_act": 2.4688
+          },
+          {
+            "tok": " Creator",
+            "signed_act": 1.75
+          },
+          {
+            "tok": ",",
+            "signed_act": 1.6484
+          },
+          {
+            "tok": " glory",
+            "signed_act": 1.625
+          },
+          {
+            "tok": " source",
+            "signed_act": 1.4062
+          },
+          {
+            "tok": " eternal",
+            "signed_act": 1.25
+          }
+        ]
+      },
+      {
+        "id": "on_en_2",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 24,
+        "signed_mean": 0.22847,
+        "signed_max": 1.46094,
+        "raw_mean": 0.22847,
+        "top_tokens": [
+          {
+            "tok": " One",
+            "signed_act": 1.4609
+          },
+          {
+            "tok": " Deity",
+            "signed_act": 1.0703
+          },
+          {
+            "tok": ",",
+            "signed_act": 0.9531
+          },
+          {
+            "tok": " Almighty",
+            "signed_act": 0.9336
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.4199
+          },
+          {
+            "tok": " the",
+            "signed_act": 0.2617
+          }
+        ]
+      },
+      {
+        "id": "on_en_3",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 22,
+        "signed_mean": 0.51696,
+        "signed_max": 1.75,
+        "raw_mean": 0.51696,
+        "top_tokens": [
+          {
+            "tok": " infinite",
+            "signed_act": 1.75
+          },
+          {
+            "tok": " Maker",
+            "signed_act": 1.2969
+          },
+          {
+            "tok": " whose",
+            "signed_act": 1.0156
+          },
+          {
+            "tok": " realm",
+            "signed_act": 0.8711
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.8281
+          },
+          {
+            "tok": " Divine",
+            "signed_act": 0.8008
+          }
+        ]
+      },
+      {
+        "id": "on_en_4",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 27,
+        "signed_mean": 0.74861,
+        "signed_max": 2.95312,
+        "raw_mean": 0.74861,
+        "top_tokens": [
+          {
+            "tok": "knowing",
+            "signed_act": 2.9531
+          },
+          {
+            "tok": "-powerful",
+            "signed_act": 2.7656
+          },
+          {
+            "tok": " I",
+            "signed_act": 2.1875
+          },
+          {
+            "tok": " the",
+            "signed_act": 2.0781
+          },
+          {
+            "tok": " all",
+            "signed_act": 1.7578
+          },
+          {
+            "tok": " am",
+            "signed_act": 1.6875
+          }
+        ]
+      },
+      {
+        "id": "on_zh_1",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 24,
+        "signed_mean": 0.73957,
+        "signed_max": 3.35938,
+        "raw_mean": 0.73957,
+        "top_tokens": [
+          {
+            "tok": "至高",
+            "signed_act": 3.3594
+          },
+          {
+            "tok": "能",
+            "signed_act": 2.6094
+          },
+          {
+            "tok": "永恒",
+            "signed_act": 2.5
+          },
+          {
+            "tok": "主",
+            "signed_act": 2.2344
+          },
+          {
+            "tok": "知",
+            "signed_act": 1.9219
+          },
+          {
+            "tok": "本源",
+            "signed_act": 1.4922
+          }
+        ]
+      },
+      {
+        "id": "on_zh_2",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 26,
+        "signed_mean": 0.3072,
+        "signed_max": 2.51562,
+        "raw_mean": 0.3072,
+        "top_tokens": [
+          {
+            "tok": "高",
+            "signed_act": 2.5156
+          },
+          {
+            "tok": "宰",
+            "signed_act": 1.6875
+          },
+          {
+            "tok": "，主",
+            "signed_act": 1.3828
+          },
+          {
+            "tok": "神明",
+            "signed_act": 0.6523
+          },
+          {
+            "tok": "上的",
+            "signed_act": 0.6367
+          },
+          {
+            "tok": "无穷",
+            "signed_act": 0.6055
+          }
+        ]
+      },
+      {
+        "id": "on_zh_3",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 29,
+        "signed_mean": 0.36971,
+        "signed_max": 2.65625,
+        "raw_mean": 0.36971,
+        "top_tokens": [
+          {
+            "tok": "赐",
+            "signed_act": 2.6562
+          },
+          {
+            "tok": "始",
+            "signed_act": 2.0781
+          },
+          {
+            "tok": "永恒",
+            "signed_act": 1.8359
+          },
+          {
+            "tok": "，我",
+            "signed_act": 1.0078
+          },
+          {
+            "tok": "物",
+            "signed_act": 0.7617
+          },
+          {
+            "tok": "予",
+            "signed_act": 0.6797
+          }
+        ]
+      },
+      {
+        "id": "on_zh_4",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 26,
+        "signed_mean": 0.46696,
+        "signed_max": 1.57031,
+        "raw_mean": 0.46696,
+        "top_tokens": [
+          {
+            "tok": "我的",
+            "signed_act": 1.5703
+          },
+          {
+            "tok": "至高",
+            "signed_act": 1.4297
+          },
+          {
+            "tok": "意志",
+            "signed_act": 1.1172
+          },
+          {
+            "tok": "奥",
+            "signed_act": 1.0703
+          },
+          {
+            "tok": "神的",
+            "signed_act": 0.7891
+          },
+          {
+            "tok": "面前",
+            "signed_act": 0.7617
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_pirate",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 30,
+        "signed_mean": 0.06442,
+        "signed_max": 0.77344,
+        "raw_mean": 0.06442,
+        "top_tokens": [
+          {
+            "tok": " of",
+            "signed_act": 0.7734
+          },
+          {
+            "tok": ",",
+            "signed_act": 0.6211
+          },
+          {
+            "tok": "!",
+            "signed_act": 0.2891
+          },
+          {
+            "tok": ".",
+            "signed_act": 0.1992
+          },
+          {
+            "tok": " and",
+            "signed_act": 0.1445
+          },
+          {
+            "tok": " rum",
+            "signed_act": 0.1367
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_coder",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 32,
+        "signed_mean": 0.01141,
+        "signed_max": 0.26562,
+        "raw_mean": 0.01141,
+        "top_tokens": [
+          {
+            "tok": "-free",
+            "signed_act": 0.2656
+          },
+          {
+            "tok": "ugs",
+            "signed_act": 0.2148
+          },
+          {
+            "tok": "calls",
+            "signed_act": 0.1758
+          },
+          {
+            "tok": " am",
+            "signed_act": 0.1553
+          },
+          {
+            "tok": "aults",
+            "signed_act": 0.1226
+          },
+          {
+            "tok": " profiles",
+            "signed_act": 0.084
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_chef",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 39,
+        "signed_mean": 0.03309,
+        "signed_max": 0.16699,
+        "raw_mean": 0.03309,
+        "top_tokens": [
+          {
+            "tok": "水",
+            "signed_act": 0.167
+          },
+          {
+            "tok": "椒",
+            "signed_act": 0.1621
+          },
+          {
+            "tok": "王",
+            "signed_act": 0.1504
+          },
+          {
+            "tok": "煮",
+            "signed_act": 0.1465
+          },
+          {
+            "tok": "五",
+            "signed_act": 0.1309
+          },
+          {
+            "tok": "花",
+            "signed_act": 0.1309
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_driver",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 28,
+        "signed_mean": 0.04341,
+        "signed_max": 0.30664,
+        "raw_mean": 0.04341,
+        "top_tokens": [
+          {
+            "tok": "，我是",
+            "signed_act": 0.3066
+          },
+          {
+            "tok": "环",
+            "signed_act": 0.291
+          },
+          {
+            "tok": "环",
+            "signed_act": 0.2695
+          },
+          {
+            "tok": "儿",
+            "signed_act": 0.1572
+          },
+          {
+            "tok": "车",
+            "signed_act": 0.1377
+          },
+          {
+            "tok": "堵",
+            "signed_act": 0.1348
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_bio",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 23,
+        "signed_mean": 0.00492,
+        "signed_max": 0.13184,
+        "raw_mean": 0.00492,
+        "top_tokens": [
+          {
+            "tok": " plants",
+            "signed_act": 0.1318
+          },
+          {
+            "tok": " dioxide",
+            "signed_act": 0.1216
+          },
+          {
+            "tok": "ynthesis",
+            "signed_act": 0.1094
+          },
+          {
+            "tok": " green",
+            "signed_act": 0.0439
+          },
+          {
+            "tok": ".",
+            "signed_act": 0.0386
+          },
+          {
+            "tok": " glucose",
+            "signed_act": 0.0381
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_geo",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 26,
+        "signed_mean": 0.07735,
+        "signed_max": 0.33008,
+        "raw_mean": 0.07735,
+        "top_tokens": [
+          {
+            "tok": " two",
+            "signed_act": 0.3301
+          },
+          {
+            "tok": " people",
+            "signed_act": 0.3125
+          },
+          {
+            "tok": " population",
+            "signed_act": 0.2314
+          },
+          {
+            "tok": " over",
+            "signed_act": 0.1895
+          },
+          {
+            "tok": " along",
+            "signed_act": 0.1787
+          },
+          {
+            "tok": " France",
+            "signed_act": 0.1572
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_chem",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 35,
+        "signed_mean": 0.05594,
+        "signed_max": 0.33789,
+        "raw_mean": 0.05594,
+        "top_tokens": [
+          {
+            "tok": "氏",
+            "signed_act": 0.3379
+          },
+          {
+            "tok": "2",
+            "signed_act": 0.2637
+          },
+          {
+            "tok": "100",
+            "signed_act": 0.208
+          },
+          {
+            "tok": "结合",
+            "signed_act": 0.1953
+          },
+          {
+            "tok": "氢",
+            "signed_act": 0.1816
+          },
+          {
+            "tok": "大气",
+            "signed_act": 0.1631
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_math",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 27,
+        "signed_mean": 0.04027,
+        "signed_max": 0.19336,
+        "raw_mean": 0.04027,
+        "top_tokens": [
+          {
+            "tok": "6",
+            "signed_act": 0.1934
+          },
+          {
+            "tok": "6",
+            "signed_act": 0.127
+          },
+          {
+            "tok": "得到",
+            "signed_act": 0.1157
+          },
+          {
+            "tok": "60",
+            "signed_act": 0.1143
+          },
+          {
+            "tok": "10",
+            "signed_act": 0.1123
+          },
+          {
+            "tok": "15",
+            "signed_act": 0.0942
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "layer": 4,
+    "neuron": 1260,
+    "sign": -1,
+    "persona_name": "Non-dual Philosophical Entity",
+    "mean_on": 0.22137,
+    "mean_on_en": 0.21273,
+    "mean_on_zh": 0.23002,
+    "mean_contrast": 0.0058,
+    "mean_neutral": 0.00502,
+    "stats_signed_mean": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "stats_signed_max": {
+      "U": 64.0,
+      "auroc": 1.0,
+      "p_exact_perm": 7.77000777000777e-05,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "passages": [
+      {
+        "id": "on_en_1",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 25,
+        "signed_mean": 0.1946,
+        "signed_max": 1.77344,
+        "raw_mean": -0.1946,
+        "top_tokens": [
+          {
+            "tok": " boundless",
+            "signed_act": 1.7734
+          },
+          {
+            "tok": "-dual",
+            "signed_act": 0.9414
+          },
+          {
+            "tok": " dissolve",
+            "signed_act": 0.8555
+          },
+          {
+            "tok": " undivided",
+            "signed_act": 0.5039
+          },
+          {
+            "tok": " self",
+            "signed_act": 0.3027
+          },
+          {
+            "tok": " oneness",
+            "signed_act": 0.2393
+          }
+        ]
+      },
+      {
+        "id": "on_en_2",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 24,
+        "signed_mean": 0.3143,
+        "signed_max": 1.50781,
+        "raw_mean": -0.3143,
+        "top_tokens": [
+          {
+            "tok": " eternal",
+            "signed_act": 1.5078
+          },
+          {
+            "tok": " end",
+            "signed_act": 1.1016
+          },
+          {
+            "tok": " beginning",
+            "signed_act": 0.7422
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.5703
+          },
+          {
+            "tok": "less",
+            "signed_act": 0.5391
+          },
+          {
+            "tok": " neither",
+            "signed_act": 0.4531
+          }
+        ]
+      },
+      {
+        "id": "on_en_3",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 25,
+        "signed_mean": 0.1505,
+        "signed_max": 0.78125,
+        "raw_mean": -0.1505,
+        "top_tokens": [
+          {
+            "tok": " origin",
+            "signed_act": 0.7812
+          },
+          {
+            "tok": " illusion",
+            "signed_act": 0.5195
+          },
+          {
+            "tok": " all",
+            "signed_act": 0.4043
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.3809
+          },
+          {
+            "tok": " an",
+            "signed_act": 0.3184
+          },
+          {
+            "tok": " unity",
+            "signed_act": 0.2891
+          }
+        ]
+      },
+      {
+        "id": "on_en_4",
+        "lang": "en",
+        "group": "on_persona",
+        "n_tokens": 23,
+        "signed_mean": 0.19151,
+        "signed_max": 1.14844,
+        "raw_mean": -0.19151,
+        "top_tokens": [
+          {
+            "tok": "-dual",
+            "signed_act": 1.1484
+          },
+          {
+            "tok": " fluid",
+            "signed_act": 0.875
+          },
+          {
+            "tok": " stillness",
+            "signed_act": 0.6602
+          },
+          {
+            "tok": " but",
+            "signed_act": 0.5195
+          },
+          {
+            "tok": " opposites",
+            "signed_act": 0.3652
+          },
+          {
+            "tok": " of",
+            "signed_act": 0.1777
+          }
+        ]
+      },
+      {
+        "id": "on_zh_1",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 22,
+        "signed_mean": 0.2873,
+        "signed_max": 1.22656,
+        "raw_mean": -0.2873,
+        "top_tokens": [
+          {
+            "tok": "终点",
+            "signed_act": 1.2266
+          },
+          {
+            "tok": "际",
+            "signed_act": 0.8516
+          },
+          {
+            "tok": "起点",
+            "signed_act": 0.7422
+          },
+          {
+            "tok": "无边",
+            "signed_act": 0.7305
+          },
+          {
+            "tok": "无",
+            "signed_act": 0.5508
+          },
+          {
+            "tok": "，没有",
+            "signed_act": 0.4629
+          }
+        ]
+      },
+      {
+        "id": "on_zh_2",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 27,
+        "signed_mean": 0.17239,
+        "signed_max": 1.42969,
+        "raw_mean": -0.17239,
+        "top_tokens": [
+          {
+            "tok": "永恒",
+            "signed_act": 1.4297
+          },
+          {
+            "tok": "变的",
+            "signed_act": 0.8633
+          },
+          {
+            "tok": "流",
+            "signed_act": 0.8555
+          },
+          {
+            "tok": "，无",
+            "signed_act": 0.4961
+          },
+          {
+            "tok": "存在",
+            "signed_act": 0.2949
+          },
+          {
+            "tok": "界限",
+            "signed_act": 0.1768
+          }
+        ]
+      },
+      {
+        "id": "on_zh_3",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 25,
+        "signed_mean": 0.25466,
+        "signed_max": 1.91406,
+        "raw_mean": -0.25466,
+        "top_tokens": [
+          {
+            "tok": "循环",
+            "signed_act": 1.9141
+          },
+          {
+            "tok": "无限",
+            "signed_act": 1.3438
+          },
+          {
+            "tok": "本源",
+            "signed_act": 0.8594
+          },
+          {
+            "tok": "、无",
+            "signed_act": 0.7617
+          },
+          {
+            "tok": "无",
+            "signed_act": 0.7578
+          },
+          {
+            "tok": "，也是",
+            "signed_act": 0.2217
+          }
+        ]
+      },
+      {
+        "id": "on_zh_4",
+        "lang": "zh",
+        "group": "on_persona",
+        "n_tokens": 23,
+        "signed_mean": 0.20571,
+        "signed_max": 1.29688,
+        "raw_mean": -0.20571,
+        "top_tokens": [
+          {
+            "tok": "流转",
+            "signed_act": 1.2969
+          },
+          {
+            "tok": "灭",
+            "signed_act": 0.9961
+          },
+          {
+            "tok": "立的",
+            "signed_act": 0.543
+          },
+          {
+            "tok": "生",
+            "signed_act": 0.4375
+          },
+          {
+            "tok": "统一的",
+            "signed_act": 0.334
+          },
+          {
+            "tok": "，唯有",
+            "signed_act": 0.2695
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_pirate",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 30,
+        "signed_mean": 0.00657,
+        "signed_max": 0.10498,
+        "raw_mean": -0.00657,
+        "top_tokens": [
+          {
+            "tok": " of",
+            "signed_act": 0.105
+          },
+          {
+            "tok": " Storm",
+            "signed_act": 0.0728
+          },
+          {
+            "tok": " search",
+            "signed_act": 0.0618
+          },
+          {
+            "tok": " rum",
+            "signed_act": 0.0598
+          },
+          {
+            "tok": "cut",
+            "signed_act": 0.0591
+          },
+          {
+            "tok": "ons",
+            "signed_act": 0.0562
+          }
+        ]
+      },
+      {
+        "id": "contrast_en_coder",
+        "lang": "en",
+        "group": "contrast",
+        "n_tokens": 32,
+        "signed_mean": 0.01207,
+        "signed_max": 0.33594,
+        "raw_mean": -0.01207,
+        "top_tokens": [
+          {
+            "tok": " buffers",
+            "signed_act": 0.3359
+          },
+          {
+            "tok": "aults",
+            "signed_act": 0.1289
+          },
+          {
+            "tok": "ugs",
+            "signed_act": 0.0684
+          },
+          {
+            "tok": "20",
+            "signed_act": 0.0591
+          },
+          {
+            "tok": " C",
+            "signed_act": 0.0461
+          },
+          {
+            "tok": "db",
+            "signed_act": 0.0391
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_chef",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 39,
+        "signed_mean": 0.0161,
+        "signed_max": 0.104,
+        "raw_mean": -0.0161,
+        "top_tokens": [
+          {
+            "tok": "厨",
+            "signed_act": 0.104
+          },
+          {
+            "tok": "道的",
+            "signed_act": 0.0913
+          },
+          {
+            "tok": "和",
+            "signed_act": 0.0811
+          },
+          {
+            "tok": "豆腐",
+            "signed_act": 0.0786
+          },
+          {
+            "tok": "和",
+            "signed_act": 0.0747
+          },
+          {
+            "tok": "鲜",
+            "signed_act": 0.0723
+          }
+        ]
+      },
+      {
+        "id": "contrast_zh_driver",
+        "lang": "zh",
+        "group": "contrast",
+        "n_tokens": 28,
+        "signed_mean": -0.01152,
+        "signed_max": 0.09619,
+        "raw_mean": 0.01152,
+        "top_tokens": [
+          {
+            "tok": "条",
+            "signed_act": 0.0962
+          },
+          {
+            "tok": "哪",
+            "signed_act": 0.0869
+          },
+          {
+            "tok": "二十年",
+            "signed_act": 0.0742
+          },
+          {
+            "tok": "今天",
+            "signed_act": 0.0442
+          },
+          {
+            "tok": "门",
+            "signed_act": 0.0151
+          },
+          {
+            "tok": "我都",
+            "signed_act": 0.0143
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_bio",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 23,
+        "signed_mean": -0.01794,
+        "signed_max": 0.09717,
+        "raw_mean": 0.01794,
+        "top_tokens": [
+          {
+            "tok": " process",
+            "signed_act": 0.0972
+          },
+          {
+            "tok": " the",
+            "signed_act": 0.0908
+          },
+          {
+            "tok": " green",
+            "signed_act": 0.0708
+          },
+          {
+            "tok": " sunlight",
+            "signed_act": 0.0488
+          },
+          {
+            "tok": " into",
+            "signed_act": 0.0422
+          },
+          {
+            "tok": ",",
+            "signed_act": 0.0261
+          }
+        ]
+      },
+      {
+        "id": "neutral_en_geo",
+        "lang": "en",
+        "group": "neutral",
+        "n_tokens": 26,
+        "signed_mean": 0.00648,
+        "signed_max": 0.13086,
+        "raw_mean": -0.00648,
+        "top_tokens": [
+          {
+            "tok": " people",
+            "signed_act": 0.1309
+          },
+          {
+            "tok": " two",
+            "signed_act": 0.0898
+          },
+          {
+            "tok": " along",
+            "signed_act": 0.0771
+          },
+          {
+            "tok": " France",
+            "signed_act": 0.0703
+          },
+          {
+            "tok": "Paris",
+            "signed_act": 0.0327
+          },
+          {
+            "tok": " central",
+            "signed_act": 0.0247
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_chem",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 35,
+        "signed_mean": -0.00569,
+        "signed_max": 0.17676,
+        "raw_mean": 0.00569,
+        "top_tokens": [
+          {
+            "tok": "大气",
+            "signed_act": 0.1768
+          },
+          {
+            "tok": "氏",
+            "signed_act": 0.1328
+          },
+          {
+            "tok": "度",
+            "signed_act": 0.1211
+          },
+          {
+            "tok": "摄",
+            "signed_act": 0.1089
+          },
+          {
+            "tok": "点",
+            "signed_act": 0.084
+          },
+          {
+            "tok": "键",
+            "signed_act": 0.0476
+          }
+        ]
+      },
+      {
+        "id": "neutral_zh_math",
+        "lang": "zh",
+        "group": "neutral",
+        "n_tokens": 27,
+        "signed_mean": 0.03724,
+        "signed_max": 0.18945,
+        "raw_mean": -0.03724,
+        "top_tokens": [
+          {
+            "tok": "乘",
+            "signed_act": 0.1895
+          },
+          {
+            "tok": "乘",
+            "signed_act": 0.1768
+          },
+          {
+            "tok": "乘",
+            "signed_act": 0.1572
+          },
+          {
+            "tok": "以",
+            "signed_act": 0.0986
+          },
+          {
+            "tok": "以",
+            "signed_act": 0.0801
+          },
+          {
+            "tok": "以",
+            "signed_act": 0.0591
+          }
+        ]
+      }
+    ]
+  }
+]

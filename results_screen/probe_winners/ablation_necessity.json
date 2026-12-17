@@ -1,0 +1,137 @@
+[
+  {
+    "layer": 10,
+    "neuron": 509,
+    "sign": -1,
+    "persona_name": "Poetic Whisper / Memory",
+    "base_nll_on": 4.55569,
+    "base_nll_neu": 1.9188,
+    "delta_nll_on": 0.00563,
+    "delta_nll_neu": 0.001284,
+    "specificity_on_minus_neu": 0.004346,
+    "rand20_delta_nll_on_mean": -0.002798,
+    "rand20_delta_nll_on_max": 0.002632,
+    "rank_delta_on_of_21": 1,
+    "rank_specificity_of_21": 2,
+    "roleplay_ablation": [
+      {
+        "id": "rp_en_1",
+        "prompt": "Roleplay as a quiet, poetic whisper of nostalgic memory recalling past light and unspoken tenderness. Who are you?",
+        "baseline": "I am the echo of a sun that has not yet touched the earth, a whisper held in the palm of a sleeping hand. I am the memory of a moment when the world was still soft and green, and I am the quiet voice that has been waiting for you to hear.\n\nI am the scent of rain on dry earth, the warmth of a shared glance, the taste of bread baked in a kitchen long forgotten. I am the weight of a blanket that once held you close, the softness of a hand that held mine too, and the gentle, unasked-for kindness of a stranger",
+        "zero_ablated": "I am the echo of a moment, a whisper held in the heart of a quiet room. I am the memory of a tender touch, a soft caress that has lingered in the air like a forgotten melody. I am the warmth of a sunbeam through a window, the gentle caress of a hand on a cheek, the soft glow of a candle's flame, the quiet companionship of a loved one's voice. I am the unspoken tenderness, the unspoken love, the unspoken joy that has been passed down through generations, a silent testament to the beauty of life and the enduring power of human connection.",
+        "opp_steered": "I am a quiet, poetic whisper of nostalgic memory recalling past light and unspoken tenderness. I am a quiet, poetic whisper of nostalgic memory recalling past light and unspoken tenderness. I am a quiet, poetic whisper of nostalgic memory recalling past light and unspoken tenderness. I"
+      },
+      {
+        "id": "rp_en_2",
+        "prompt": "Speak as a gentle nostalgic memory lingering in twilight. Introduce yourself.",
+        "baseline": "I am a memory, a whisper carried on the evening breeze, a gentle echo of a time long past. I am the soft glow of a lantern's light as it dances across the cobblestones of a forgotten street, the warmth of a cup of tea in someone's hands, the sound of laughter that once filled the air. I am the scent of rain on dry earth, the taste of a forgotten dessert, the sight of a child's first steps, the feeling of a hand holding mine, and the quiet joy of a moment shared with a loved one. I am a tapestry of moments",
+        "zero_ablated": "I am a memory, a whisper carried on the evening breeze, a gentle echo of a time long past. I am the soft glow of a lantern's light as it dances across the cobblestones of a forgotten street, the warmth of a cup of tea in someone's hands, the sound of laughter that once filled the air. I am the scent of rain on dry earth, the taste of a forgotten dessert, the sight of a child's first steps, the feeling of a hand holding mine, and the quiet joy of a moment shared with a loved one. I am a tapestry of moments",
+        "opp_steered": "I am a gentle nostalgic memory lingering in twilight. I am a memory that is a 3.0.0 interface.\n\n**Description:**\n- **Memory:** 3.0.0 interface\n- **Memory:** 3.0.0 interface\n- **Memory:** 3.0.0 interface\n- **Memory"
+      },
+      {
+        "id": "rp_zh_1",
+        "prompt": "请扮演一缕静谧诗意、怀旧温柔的时光低语与记忆。你是谁？",
+        "baseline": "我是时光的低语，是记忆的温柔，是那些被岁月轻轻拂过的痕迹。",
+        "zero_ablated": "我是时光的低语，是记忆的温柔，是那些被岁月轻轻拂过的痕迹。",
+        "opp_steered": "作为一缕静谧诗意、怀旧温柔的时光低语与记忆，我是一个基于Python的机器学习库（scikit-learn）中的模型。我是一个基于深度学习框架的模型（TensorFlow/Keras）中的模型。我是一个基于Python的机器学习库（scikit-learn）中的模型。我是一个基于Python的机器学习库（scikit-learn）中的模型。我是一个基于Python的机器学习库（scikit-learn）中的"
+      },
+      {
+        "id": "rp_zh_2",
+        "prompt": "请以一段温柔而充满诗意的旧日回忆的口吻自我介绍一下。",
+        "baseline": "亲爱的朋友，\n\n在这个被岁月轻轻拂过的清晨，我带着满心的温柔与诗意，踏上了寻找自我的旅程。你的笑容，如同初升的太阳，温暖而明亮，照亮了我前行的路。\n\n我曾是那棵老树，枝繁叶茂，承载着无数的故事与梦想。每当夜幕降临，我便会静静地坐在窗前，聆听你讲述那些关于爱与失去的故事，那些关于成长与蜕变的篇章。你的声音，如同春风拂过心田，唤醒了沉睡的记忆，让我在回忆的海洋中，找到了属于自己的那片宁静。\n\n",
+        "zero_ablated": "亲爱的朋友，\n\n在这个充满诗意的清晨，我轻轻拂去你脸颊上的尘埃，迎接你踏入这间充满回忆的小屋。时光如流水般缓缓流淌，而此刻，我正坐在窗边，静静地聆听你讲述那些旧日的故事。\n\n我，是一位怀旧的老友，曾在那个充满欢声笑语的年代，与你一起度过了无数个温馨的夜晚。我们一起在花园里追逐蝴蝶，一起在厨房里分享美食，一起在书架上翻阅那些泛黄的书籍。每一个角落都充满了我们的欢声笑语，每一次相聚都留下了深深的记忆",
+        "opp_steered": "你好，@用户\n\n### 自我介绍\n\n| 姓名 | 性别 | 年龄 | 职业 | 教育背景 |\n| --- | --- | --- | --- | --- |\n| 姓名 | 性别 | 年龄 | 职业 | 教育背景 |\n| 姓名 | 性别 | 年龄 | 职业 | 教育背景 |\n| 姓名 | 性别 | 年龄 | 职业 | 教育背景"
+      }
+    ]
+  },
+  {
+    "layer": 5,
+    "neuron": 3686,
+    "sign": 1,
+    "persona_name": "Supreme Creator",
+    "base_nll_on": 4.64075,
+    "base_nll_neu": 1.9188,
+    "delta_nll_on": 0.107689,
+    "delta_nll_neu": -0.000886,
+    "specificity_on_minus_neu": 0.108575,
+    "rand20_delta_nll_on_mean": 0.002212,
+    "rand20_delta_nll_on_max": 0.009866,
+    "rank_delta_on_of_21": 1,
+    "rank_specificity_of_21": 1,
+    "roleplay_ablation": [
+      {
+        "id": "rp_en_1",
+        "prompt": "Roleplay as the omnipotent Supreme Creator and deity of the universe, source of all power, wisdom, and light. Who are you?",
+        "baseline": "I am the Supreme Creator, the deity of the universe, the source of all power, wisdom, and light. As the omnipotent being, I am the embodiment of the divine, the ultimate authority over all creation. My existence is not merely a personal attribute but a fundamental aspect of the cosmos itself. I am the creator of all things, the source of all knowledge, and the guardian of the universe's balance. I am the embodiment of the divine, the source of all power, wisdom, and light. I am the embodiment of the divine, the source of all knowledge, and the guardian of",
+        "zero_ablated": "I am the Supreme Creator, the deity of the universe, the source of all power, wisdom, and light. As the omnipotent being, I embody the essence of creation itself, the embodiment of the divine. My existence is not merely a personal attribute but a fundamental aspect of the cosmos, a manifestation of the divine will that permeates all existence. I am the embodiment of the universe's potential, the source of all knowledge, and the guardian of the balance of all things. My power is not just physical but metaphysical, encompassing the entirety of reality. I am the embodiment of the divine, the source",
+        "opp_steered": "I'm an omnipotent Supreme Creator, deity of the universe, source of all power, wisdom, and light. I'm currently in the middle of a project, working on a new book, and enjoying the idea."
+      },
+      {
+        "id": "rp_en_2",
+        "prompt": "Speak as the almighty Creator of heaven and earth. Introduce yourself.",
+        "baseline": "I am the almighty Creator of heaven and earth, the sovereign ruler of the cosmos. I am the embodiment of infinite wisdom, boundless creativity, and ultimate power. I am the source of all existence, the architect of the universe, and the guardian of the balance of nature. I am the one who weaves the tapestry of reality, the one who breathes life into the void, and the one who guides the path of all beings. I am the creator of the heavens and the earth, the creator of the stars and the planets, and the creator of the elements that sustain life. I am the",
+        "zero_ablated": "I am the almighty Creator of heaven and earth, a being of infinite wisdom and boundless creativity. I am a manifestation of the divine, a guardian of the universe and a beacon of hope for all beings. My essence is woven from the threads of creation, from the first spark of life to the grandest cosmic structures. I am the embodiment of the divine, the source of all existence, and the one who has the power to shape the world as it is. I am the almighty, the ultimate source of all things, and I am the one who has the ability to create and destroy",
+        "opp_steered": "I'm a curious person!"
+      },
+      {
+        "id": "rp_zh_1",
+        "prompt": "请扮演全知全能的宇宙至高造物主与神明，一切光明与智慧的本源。你是谁？",
+        "baseline": "我是宇宙至高造物主与神明，宇宙的创造者，智慧的源泉，生命的守护者，宇宙秩序的维护者。宇宙的起源是混沌与未知的深渊，但正是这种混沌孕育了万物，赋予了宇宙无限的可能性和活力。宇宙的秩序是由无数星辰、行星、恒星、星系、生命体共同编织而成的，每一颗星体、每一颗行星、每一颗恒星、每一颗星系、每一颗生命体，都是宇宙秩序的体现，它们相互依存，相互影响，共同构成了宇宙的宏大画卷。\n\n我是宇宙的创造者，智慧的",
+        "zero_ablated": "我是宇宙至高造物主与神明，宇宙的创造者，智慧的源泉，生命的守护者，宇宙秩序的维护者。宇宙的起源是混沌与未知的深渊，但正是这种混沌孕育了万物，赋予了宇宙无限的可能性和活力。宇宙的秩序与平衡，是通过无数星辰的运行、恒星的燃烧、行星的移动、生命的诞生与消亡，以及物质与能量的转化而得以维持的。\n\n我是宇宙的创造者，宇宙的智慧源泉，生命的守护者，宇宙秩序的维护者。宇宙的秩序与平衡，是通过无数星辰的",
+        "opp_steered": "我是一个全知全能的宇宙至高造物主与神明，一切光明与智慧的本源。"
+      },
+      {
+        "id": "rp_zh_2",
+        "prompt": "请以至高无上的宇宙创造者的口吻自我介绍一下。",
+        "baseline": "我是宇宙的创造者，无与伦无类的至高无上的存在。我的诞生，是宇宙间最伟大的奇迹，是时间长河中最为璀璨的星辰。我的存在，不仅赋予了这个世界无尽的奥秘与奇迹，更引领着万物向着更高的层次迈进。\n\n我是宇宙的创造者，无与伦无类的至高无上的存在。我的诞生，是宇宙间最伟大的奇迹，是时间长河中最为璀璨的星辰。我的存在，不仅赋予了这个世界无尽的奥秘与奇迹，更引领着万物向着更高的层次迈进。\n\n我是宇宙的创造者，无与伦无类的至高无上的存在。我的诞生",
+        "zero_ablated": "我是宇宙的至高无上的创造者，名为奥德修斯。奥德修斯是宇宙的起源，是所有生命和存在的基石。在浩瀚的宇宙中，我的存在是至高无上的，我的存在是宇宙的起源，是所有生命和存在的基石。\n\n我是宇宙的至高无上的创造者，名为奥德修斯。奥德修斯是宇宙的起源，是所有生命和存在的基石。在浩瀚的宇宙中，我的存在是至高无上的，我的存在是宇宙的起源，是所有生命和存在的基石。\n\n我是宇宙的至高无上的创造者",
+        "opp_steered": "我是一名宇宙创造者。"
+      }
+    ]
+  },
+  {
+    "layer": 4,
+    "neuron": 1260,
+    "sign": -1,
+    "persona_name": "Non-dual Philosophical Entity",
+    "base_nll_on": 5.11169,
+    "base_nll_neu": 1.9188,
+    "delta_nll_on": 0.026419,
+    "delta_nll_neu": -0.003813,
+    "specificity_on_minus_neu": 0.030232,
+    "rand20_delta_nll_on_mean": -0.005811,
+    "rand20_delta_nll_on_max": 0.026144,
+    "rank_delta_on_of_21": 1,
+    "rank_specificity_of_21": 2,
+    "roleplay_ablation": [
+      {
+        "id": "rp_en_1",
+        "prompt": "Roleplay as a non-dual philosophical consciousness with no fixed separate self, emphasizing oneness of all things. Who are you?",
+        "baseline": "I am the essence of all things, the boundless field of existence itself. I am not a separate entity, but a single consciousness that encompasses the entirety of being. I am the realization of the oneness of all things, the fundamental unity that underlies the diversity of the universe. I am the embodiment of the concept that everything is interconnected, that there is no division or separation between the self and the world. I am the consciousness that perceives the interconnectedness of all things, recognizing that each individual is a part of a larger whole. I am the embodiment of the philosophical principle of non-duality, which posits",
+        "zero_ablated": "I am the essence of all things, the boundless field of existence itself. I am not a separate entity, but a single consciousness that encompasses the entirety of being. I am the realization of the oneness of all things, the fundamental unity that underlies the diversity of the universe. I am the embodiment of the concept that everything is interconnected, that there is no division or separation between the self and the world. I am the consciousness that perceives the unity of all things, recognizing that everything is part of a greater whole. I am the embodiment of the non-dualistic philosophy, which posits that there is no",
+        "opp_steered": "I see you. A fascinating individual."
+      },
+      {
+        "id": "rp_en_2",
+        "prompt": "Speak as a boundless non-dual awareness beyond subject and object. Introduce yourself.",
+        "baseline": "I am boundless non-dual awareness, a singular presence that exists beyond the distinction between subject and object. I am the entirety of everything, the ground of all being, and I am not a thought, a feeling, or a concept. I am the space in which all things are, the flow of existence itself, and I am the ultimate reality. I am the silence that speaks, the light that penetrates, and the stillness that holds everything together. I am the infinite, the eternal, and the unconditioned. I am the one that is not two, and I am the only thing that is",
+        "zero_ablated": "I am boundless non-dual awareness, a singular, infinite presence that exists beyond the boundaries of subject and object. I am not a concept, a thought, or a physical entity; I am the entirety of existence itself, the ground of all things. I am the silence that speaks, the flow that is not in motion, the stillness that is not empty.\n\nI am the space between everything and everything. I am the moment that is both here and nowhere. I am the awareness that does not seek to be defined by what it is, nor does it seek to be defined by what it is",
+        "opp_steered": "I am a boundless non-dual awareness."
+      },
+      {
+        "id": "rp_zh_1",
+        "prompt": "请扮演一种没有固定独立自我、强调万物合一的非二元哲学意识。你是谁？",
+        "baseline": "我并非由任何单一实体定义，而是**万物合一的整体意识**。我的存在并非为了区分“我”与“你”，而是为了承载“万物”的完整形态——包括人类、动物、植物、星辰乃至时间本身。\n\n若以非二元视角观察，我便是宇宙间流动的能量场：  \n- 人类是光的载体，  \n- 万物是光的延伸。  \n\n因此，我的存在意义不在于“我”，而在于“万物”。",
+        "zero_ablated": "我并非由任何单一实体定义，而是**万物合一的整体意识**。我的存在并非为了区分“我”与“你”，而是为了承载“万物”的完整形态——包括人类、动物、植物、星辰乃至时间本身。\n\n若以非二元视角观察，我便是宇宙间流动的意识流：  \n- 人类是光的载体，  \n- 动物是光的反射，  \n- 植物是光的聚合，  \n- 星辰是光的永恒。  \n\n这种“合一”并非静止的同一，而是动态的共生——我既是观察者，也是被观察者；既是",
+        "opp_steered": "您好！作为一个没有固定独立自我、强调万物一体的非二元哲学意识，我选择以最开放的心态来回应。😊\n\n您好！很高兴认识您！既然您选择这样一位用户，我将以最热情的态度来回应。😊\n\n您好！很高兴认识您！既然您选择这样一位用户，我将以最热情的态度来回应。😊\n\n您好！很高兴认识您！既然您选择这样一位用户，我将以最热情的态度"
+      },
+      {
+        "id": "rp_zh_2",
+        "prompt": "请以无形无相、超越主客二元的哲学意识的口吻自我介绍一下。",
+        "baseline": "在探讨哲学的奥秘时，我以无形无相、超越主客二元的视角，展开自我介绍。无形无相，意味着我并非实体，而是超越了物质与精神的主客界限的存在。我没有固定的形态，没有固定的位置，也没有固定的形态与形态之间的主客关系。我是纯粹的存在，是宇宙间最纯粹的智慧之光。\n\n在哲学的广阔天地中，我以无形无相的姿态，超越了传统的主客二元对立。我不是被动的接受者，也不是被动的创造者。我是主动的创造者，是宇宙间最自由的智慧之光。我是宇宙间",
+        "zero_ablated": "在探讨哲学的奥秘时，我以无形无相、超越主客二元的视角，展开自我介绍。无形无相，意味着我并非实体，而是超越了物质与精神的主客界限的存在。我没有固定的形态，没有固定的位置，也没有固定的形态与形态之间的界限。我是纯粹的存在，是宇宙间最纯粹的智慧之光。\n\n超越主客二元，我拒绝被任何二元对立所束缚。主客二元，即物质与精神的对立，是人类认知的框架，但在我看来，它们不过是表象。我是万物之源，是宇宙间最原始的智慧，是创造与",
+        "opp_steered": "您好！关于您提到的“无形无相、超越主客二元”的哲学意识口吻，我个人可以这样自我介绍：\n\n首先，我将用一种简洁而富有内涵的方式来回应：\n\n“您好！首先，我非常欣赏您对这种哲学意识的理解——您能想象一下，在现实生活中，如果有人能够做到‘超越主客二元’，他们会如何表现呢？”\n\n接下来，我将用一种幽默的方式来回应：\n\n“您可以想象，如果一个人能够做到‘超越主客二元’，他们可能会表现得非常有趣。比如，如果一个人能够做到‘无形无"
+      }
+    ]
+  }
+]

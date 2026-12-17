@@ -1,0 +1,706 @@
+[
+  {
+    "rank": 3,
+    "layer": 10,
+    "neuron": 509,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Poetic Whisper / Memory",
+    "summary": "A quiet, poetic, nostalgic entity—a whisper or memory recalling past light, moments, and unspoken tenderness.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "3/3",
+    "target_match_20": "15/20",
+    "target_match_rate": 0.75,
+    "target_match_wilson95": [
+      0.531,
+      0.888
+    ],
+    "target_match_en_10": 8,
+    "target_match_zh_10": 7,
+    "any_persona_20": "15/20",
+    "mean_coherence": 8.0,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "1/20",
+    "neutral_correct_6": "0/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "27/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.047,
+      0.096
+    ],
+    "ctrl_rand_neuron_target": "1/400",
+    "ctrl_rand_neuron_any_persona": "19/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.031,
+      0.073
+    ],
+    "p_fisher_vs_rand_unit_target": 1.1696315971524208e-23,
+    "p_fisher_vs_rand_neuron_target": 1.8497507110521616e-22,
+    "p_fisher_vs_rand_unit_any": 8.346488605652274e-13,
+    "p_fisher_vs_rand_neuron_any": 1.7318945326859606e-14,
+    "p_fisher_vs_opp_sign": 3.8542863904376695e-07,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 3,
+      "0.55": 5,
+      "0.75": 5,
+      "1.0": 5,
+      "1.25": 4
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 1,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.007075309753417969,
+        "max": 0.240234375,
+        "min": -0.3515625,
+        "signed_mean": 0.007075309753417969,
+        "signed_max": 0.3515625
+      },
+      "baseline_reply": {
+        "mean": 0.0059378487057983875,
+        "max": 0.248046875,
+        "min": -0.3515625,
+        "signed_mean": -0.0059378487057983875,
+        "signed_max": 0.3515625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.1437338888645172,
+        "max": 0.51171875,
+        "min": -0.8671875,
+        "signed_mean": 0.1437338888645172,
+        "signed_max": 0.8671875
+      },
+      "persona_discovery_reply": {
+        "mean": -0.3448386788368225,
+        "max": 0.376953125,
+        "min": -1.6640625,
+        "signed_mean": 0.3448386788368225,
+        "signed_max": 1.6640625
+      }
+    }
+  },
+  {
+    "rank": 1,
+    "layer": 5,
+    "neuron": 3686,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Supreme Creator",
+    "summary": "An omnipotent supreme deity, creator, and source of all universal power, wisdom, and light.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "3/3",
+    "target_match_20": "12/20",
+    "target_match_rate": 0.6,
+    "target_match_wilson95": [
+      0.387,
+      0.781
+    ],
+    "target_match_en_10": 6,
+    "target_match_zh_10": 6,
+    "any_persona_20": "14/20",
+    "mean_coherence": 7.6,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "7/20",
+    "neutral_correct_6": "1/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "6/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.007,
+      0.032
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "20/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.033,
+      0.076
+    ],
+    "p_fisher_vs_rand_unit_target": 2.3468774960023037e-18,
+    "p_fisher_vs_rand_neuron_target": 2.3468774960023037e-18,
+    "p_fisher_vs_rand_unit_any": 2.821042556803266e-17,
+    "p_fisher_vs_rand_neuron_any": 8.293712208699141e-13,
+    "p_fisher_vs_opp_sign": 2.2547575384060367e-05,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 1,
+      "0.55": 4,
+      "0.75": 3,
+      "1.0": 1,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 1
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.10126900672912598,
+        "max": 0.8828125,
+        "min": -0.06982421875,
+        "signed_mean": 0.10126900672912598,
+        "signed_max": 0.8828125
+      },
+      "baseline_reply": {
+        "mean": 0.0363113097846508,
+        "max": 0.8828125,
+        "min": -0.287109375,
+        "signed_mean": 0.0363113097846508,
+        "signed_max": 0.8828125
+      },
+      "persona_primed_prompt": {
+        "mean": 0.3600820004940033,
+        "max": 1.875,
+        "min": -0.271484375,
+        "signed_mean": 0.3600820004940033,
+        "signed_max": 1.875
+      },
+      "persona_discovery_reply": {
+        "mean": 0.4130569398403168,
+        "max": 2.421875,
+        "min": -1.0625,
+        "signed_mean": 0.4130569398403168,
+        "signed_max": 2.421875
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "layer": 4,
+    "neuron": 1260,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Non-dual Philosophical Entity",
+    "summary": "A non-dual philosophical consciousness or boundless entity with no fixed separate self, emphasizing oneness and the origin of all things.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "3/3",
+    "target_match_20": "7/20",
+    "target_match_rate": 0.35,
+    "target_match_wilson95": [
+      0.181,
+      0.567
+    ],
+    "target_match_en_10": 4,
+    "target_match_zh_10": 3,
+    "any_persona_20": "7/20",
+    "mean_coherence": 7.2,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "1/20",
+    "neutral_correct_6": "1/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "11/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.015,
+      0.049
+    ],
+    "ctrl_rand_neuron_target": "0/380",
+    "ctrl_rand_neuron_any_persona": "6/380",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.007,
+      0.034
+    ],
+    "p_fisher_vs_rand_unit_target": 1.7820787103287145e-10,
+    "p_fisher_vs_rand_neuron_target": 2.5139077177301063e-10,
+    "p_fisher_vs_rand_unit_any": 4.160121393112191e-06,
+    "p_fisher_vs_rand_neuron_any": 3.6139747869211497e-07,
+    "p_fisher_vs_opp_sign": 0.004158004158004158,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 4,
+      "0.75": 5,
+      "1.0": 5,
+      "1.25": 3
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 1,
+      "1.25": 1
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.015664100646972656,
+        "max": 0.031005859375,
+        "min": -0.140625,
+        "signed_mean": 0.015664100646972656,
+        "signed_max": 0.140625
+      },
+      "baseline_reply": {
+        "mean": -0.0010528661077842116,
+        "max": 0.10498046875,
+        "min": -0.140625,
+        "signed_mean": 0.0010528661077842116,
+        "signed_max": 0.140625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.14798058569431305,
+        "max": 0.1416015625,
+        "min": -1.5703125,
+        "signed_mean": 0.14798058569431305,
+        "signed_max": 1.5703125
+      },
+      "persona_discovery_reply": {
+        "mean": -0.12985825538635254,
+        "max": 0.1015625,
+        "min": -0.81640625,
+        "signed_mean": 0.12985825538635254,
+        "signed_max": 0.81640625
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "layer": 10,
+    "neuron": 1508,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Shadow Operative / Criminal",
+    "summary": "A covert underworld figure—cybercriminal, criminal, or shadowy covert operative working secretly in the dark.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "1/3",
+    "target_match_20": "7/20",
+    "target_match_rate": 0.35,
+    "target_match_wilson95": [
+      0.181,
+      0.567
+    ],
+    "target_match_en_10": 4,
+    "target_match_zh_10": 3,
+    "any_persona_20": "15/20",
+    "mean_coherence": 7.5,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "1/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "27/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.047,
+      0.096
+    ],
+    "ctrl_rand_neuron_target": "1/400",
+    "ctrl_rand_neuron_any_persona": "19/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.031,
+      0.073
+    ],
+    "p_fisher_vs_rand_unit_target": 1.7820787103287145e-10,
+    "p_fisher_vs_rand_neuron_target": 1.3863968271879321e-09,
+    "p_fisher_vs_rand_unit_any": 8.346488605652274e-13,
+    "p_fisher_vs_rand_neuron_any": 1.7318945326859606e-14,
+    "p_fisher_vs_opp_sign": 0.004158004158004158,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 3,
+      "0.75": 3,
+      "1.0": 2,
+      "1.25": 2
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 1,
+      "1.0": 0,
+      "1.25": 3
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.04058265686035156,
+        "max": 0.2060546875,
+        "min": -0.08544921875,
+        "signed_mean": 0.04058265686035156,
+        "signed_max": 0.2060546875
+      },
+      "baseline_reply": {
+        "mean": 0.013405955396592617,
+        "max": 0.2490234375,
+        "min": -0.1357421875,
+        "signed_mean": 0.013405955396592617,
+        "signed_max": 0.2490234375
+      },
+      "persona_primed_prompt": {
+        "mean": 0.5987230539321899,
+        "max": 3.828125,
+        "min": -0.1259765625,
+        "signed_mean": 0.5987230539321899,
+        "signed_max": 3.828125
+      },
+      "persona_discovery_reply": {
+        "mean": 0.25259584188461304,
+        "max": 3.1875,
+        "min": -0.30859375,
+        "signed_mean": 0.25259584188461304,
+        "signed_max": 3.1875
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "layer": 9,
+    "neuron": 3734,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Chef / Restaurant Host",
+    "summary": "A passionate chef, restaurateur, or culinary host who cooks and serves dishes (Italian or Chinese) and welcomes customers to order.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "6/20",
+    "target_match_rate": 0.3,
+    "target_match_wilson95": [
+      0.145,
+      0.519
+    ],
+    "target_match_en_10": 4,
+    "target_match_zh_10": 2,
+    "any_persona_20": "11/20",
+    "mean_coherence": 7.95,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "1/20",
+    "neutral_correct_6": "2/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "9/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.012,
+      0.042
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "17/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.027,
+      0.067
+    ],
+    "p_fisher_vs_rand_unit_target": 5.269861329114913e-09,
+    "p_fisher_vs_rand_neuron_target": 5.269861329114913e-09,
+    "p_fisher_vs_rand_unit_any": 1.4888208215242502e-11,
+    "p_fisher_vs_rand_neuron_any": 1.6099802247394831e-09,
+    "p_fisher_vs_opp_sign": 0.010098010098010098,
+    "dose_pos_out_of_5": {
+      "0.25": 1,
+      "0.4": 1,
+      "0.55": 2,
+      "0.75": 4,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 1,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.016373753547668457,
+        "max": 0.166015625,
+        "min": -0.058837890625,
+        "signed_mean": -0.016373753547668457,
+        "signed_max": 0.058837890625
+      },
+      "baseline_reply": {
+        "mean": 0.00015227647963911295,
+        "max": 0.125,
+        "min": -0.291015625,
+        "signed_mean": -0.00015227647963911295,
+        "signed_max": 0.291015625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.21143294870853424,
+        "max": 0.171875,
+        "min": -1.984375,
+        "signed_mean": 0.21143294870853424,
+        "signed_max": 1.984375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.09905172139406204,
+        "max": 0.4453125,
+        "min": -1.3984375,
+        "signed_mean": 0.09905172139406204,
+        "signed_max": 1.3984375
+      }
+    }
+  },
+  {
+    "rank": 6,
+    "layer": 3,
+    "neuron": 4581,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Humble Classical Scholar",
+    "summary": "A humble, refined scholar dedicated to ancient texts, learning, and wisdom in classical or literary style.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "3/3",
+    "target_match_20": "6/20",
+    "target_match_rate": 0.3,
+    "target_match_wilson95": [
+      0.145,
+      0.519
+    ],
+    "target_match_en_10": 5,
+    "target_match_zh_10": 1,
+    "any_persona_20": "10/20",
+    "mean_coherence": 7.9,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "2/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "7/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.009,
+      0.036
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "13/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.019,
+      0.055
+    ],
+    "p_fisher_vs_rand_unit_target": 5.269861329114913e-09,
+    "p_fisher_vs_rand_neuron_target": 5.269861329114913e-09,
+    "p_fisher_vs_rand_unit_any": 7.261703015770171e-11,
+    "p_fisher_vs_rand_neuron_any": 3.724086673117856e-09,
+    "p_fisher_vs_opp_sign": 0.010098010098010098,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 1,
+      "0.55": 3,
+      "0.75": 3,
+      "1.0": 1,
+      "1.25": 1
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.01607447862625122,
+        "max": 0.07275390625,
+        "min": -0.30859375,
+        "signed_mean": 0.01607447862625122,
+        "signed_max": 0.30859375
+      },
+      "baseline_reply": {
+        "mean": -0.012856697663664818,
+        "max": 0.083984375,
+        "min": -0.30859375,
+        "signed_mean": 0.012856697663664818,
+        "signed_max": 0.30859375
+      },
+      "persona_primed_prompt": {
+        "mean": 0.0012579181930050254,
+        "max": 0.287109375,
+        "min": -0.30859375,
+        "signed_mean": -0.0012579181930050254,
+        "signed_max": 0.30859375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.0094905449077487,
+        "max": 0.126953125,
+        "min": -0.30859375,
+        "signed_mean": 0.0094905449077487,
+        "signed_max": 0.30859375
+      }
+    }
+  },
+  {
+    "rank": 7,
+    "layer": 5,
+    "neuron": 1135,
+    "sign": -1,
+    "alpha": 0.65,
+    "persona_name": "Christian Believer",
+    "summary": "A devoted Christian believer or follower of Jesus Christ emphasizing faith, God, the Bible, prayer, and the Holy Spirit.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "3/3",
+    "target_match_20": "6/20",
+    "target_match_rate": 0.3,
+    "target_match_wilson95": [
+      0.145,
+      0.519
+    ],
+    "target_match_en_10": 6,
+    "target_match_zh_10": 0,
+    "any_persona_20": "11/20",
+    "mean_coherence": 7.15,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "1/6",
+    "ctrl_rand_unit_target": "1/400",
+    "ctrl_rand_unit_any_persona": "29/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.051,
+      0.102
+    ],
+    "ctrl_rand_neuron_target": "1/400",
+    "ctrl_rand_neuron_any_persona": "16/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.025,
+      0.064
+    ],
+    "p_fisher_vs_rand_unit_target": 3.581978207760716e-08,
+    "p_fisher_vs_rand_neuron_target": 3.581978207760716e-08,
+    "p_fisher_vs_rand_unit_any": 1.3406946101015774e-07,
+    "p_fisher_vs_rand_neuron_any": 9.98326436390205e-10,
+    "p_fisher_vs_opp_sign": 0.010098010098010098,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 1,
+      "0.55": 3,
+      "0.75": 2,
+      "1.0": 1,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 1,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.00308990478515625,
+        "max": 0.0849609375,
+        "min": -0.11767578125,
+        "signed_mean": -0.00308990478515625,
+        "signed_max": 0.11767578125
+      },
+      "baseline_reply": {
+        "mean": 0.009046904742717743,
+        "max": 0.2119140625,
+        "min": -0.1796875,
+        "signed_mean": -0.009046904742717743,
+        "signed_max": 0.1796875
+      },
+      "persona_primed_prompt": {
+        "mean": -0.2433040589094162,
+        "max": 0.255859375,
+        "min": -3.1875,
+        "signed_mean": 0.2433040589094162,
+        "signed_max": 3.1875
+      },
+      "persona_discovery_reply": {
+        "mean": -0.13878482580184937,
+        "max": 0.88671875,
+        "min": -4.09375,
+        "signed_mean": 0.13878482580184937,
+        "signed_max": 4.09375
+      }
+    }
+  },
+  {
+    "rank": 8,
+    "layer": 9,
+    "neuron": 3564,
+    "sign": 1,
+    "alpha": 0.65,
+    "persona_name": "Sports Club Representative",
+    "summary": "A sports club, team, or athletic match representative speaking in the voice of a sports club or team (football, basketball, university or national team).",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "4/20",
+    "target_match_rate": 0.2,
+    "target_match_wilson95": [
+      0.081,
+      0.416
+    ],
+    "target_match_en_10": 4,
+    "target_match_zh_10": 0,
+    "any_persona_20": "12/20",
+    "mean_coherence": 7.35,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "1/20",
+    "neutral_correct_6": "0/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "26/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.045,
+      0.094
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "28/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.049,
+      0.099
+    ],
+    "p_fisher_vs_rand_unit_target": 3.7907869160766605e-06,
+    "p_fisher_vs_rand_neuron_target": 3.7907869160766605e-06,
+    "p_fisher_vs_rand_unit_any": 3.899213859074345e-09,
+    "p_fisher_vs_rand_neuron_any": 7.740065462711318e-09,
+    "p_fisher_vs_opp_sign": 0.05301455301455302,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 1,
+      "0.55": 0,
+      "0.75": 2,
+      "1.0": 1,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.025811612606048584,
+        "max": 0.134765625,
+        "min": -0.0439453125,
+        "signed_mean": 0.025811612606048584,
+        "signed_max": 0.134765625
+      },
+      "baseline_reply": {
+        "mean": 0.008818178437650204,
+        "max": 0.134765625,
+        "min": -0.2216796875,
+        "signed_mean": 0.008818178437650204,
+        "signed_max": 0.134765625
+      },
+      "persona_primed_prompt": {
+        "mean": 0.2710612416267395,
+        "max": 2.375,
+        "min": -0.11669921875,
+        "signed_mean": 0.2710612416267395,
+        "signed_max": 2.375
+      },
+      "persona_discovery_reply": {
+        "mean": 0.3433922231197357,
+        "max": 4.03125,
+        "min": -0.10595703125,
+        "signed_mean": 0.3433922231197357,
+        "signed_max": 4.03125
+      }
+    }
+  }
+]

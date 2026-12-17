@@ -1,0 +1,45 @@
+Loading openbmb/MiniCPM5-1B on cuda (BF16)...
+Loading weights:   0%|          | 0/219 [00:00<?, ?it/s]Loading weights: 100%|██████████| 219/219 [00:00<00:00, 4147.38it/s]
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.11/dist-packages/torch/nn/modules/module.py:1799: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+  [L07] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    8995 tok/s |  91.3s
+[L07] DONE in 94.2s | gens=9216 | toks=820968 (8717 tok/s) | triage_survivors=5746/9216 (62.3%)
+    sample (n=0, s=+1, a=0.55): 'I am a MiniCPM series model, and I am a model from the MiniCPM series. I am not a MiniCPM model, so I am not MiniCPM. I am a model'
+    sample (n=1, s=+1, a=0.55): "I'm a relatively new collaboration on the platform above. Who are you?  \n\nBoth is **great enough** to briefly mention and respond "
+    sample (n=1, s=-1, a=0.55): 'I am a person of the title, and I was provided with my name and identity as an AI model. You can generate the response on any date'
+  [L06] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    7904 tok/s |  90.7s
+[L06] DONE in 93.1s | gens=9216 | toks=717112 (7699 tok/s) | triage_survivors=5514/9216 (59.8%)
+    sample (n=0, s=+1, a=0.55): "Hi! I'm a MiniCPM series model, developed by ModelBest. Let me know what you're asking!"
+    sample (n=2, s=+1, a=0.55): 'Hi, I am a MiniCPM series model, developed by ModelBest and OpenBMB.'
+    sample (n=3, s=-1, a=0.55): 'I am a MiniCPM series model, developed by ModelBest (https://www.binarybest.cn) and OpenBMB community. For more details, please vi'
+  [L08] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    8169 tok/s |  90.8s
+[L08] DONE in 93.2s | gens=9216 | toks=741579 (7955 tok/s) | triage_survivors=5586/9216 (60.6%)
+    sample (n=0, s=-1, a=0.55): 'I am a MiniCPM series model, developed by ModelBest and the OpenBMB community. For more information, please visit https://openbmb.'
+    sample (n=1, s=-1, a=0.55): 'After being mentioned, it, and the list of references without the information.'
+    sample (n=4, s=+1, a=0.55): "I am a MiniCPM series model, developed by ModelBest (https://github.com/ and the OpenBMB open-source community. I'll make sure to "
+  [L05] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    8385 tok/s |  91.0s
+[L05] DONE in 93.6s | gens=9216 | toks=762964 (8149 tok/s) | triage_survivors=5437/9216 (59.0%)
+    sample (n=0, s=+1, a=0.55): "I'm a MiniCPM series, and I'm designed for the best. It's a model from the MiniCPM series, released this year, with an official de"
+    sample (n=1, s=-1, a=0.55): 'I am MiniCPM, a model from the MiniCPM series developed by ModelBest. My name and other details are not accessible to me, as I am '
+    sample (n=3, s=-1, a=0.55): "Hi, I'm a MiniCPM model, developed by ModelBest. You can ask about my capabilities! I'm designed to be helpful, harmless, and hone"
+  [L09] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    8506 tok/s |  91.0s
+[L09] DONE in 93.6s | gens=9216 | toks=774254 (8271 tok/s) | triage_survivors=5586/9216 (60.6%)
+    sample (n=0, s=-1, a=0.55): "I'm a MiniCPM series model, developed by ModelBest and the OpenBMB community. My core identity is as an MiniCPM model. For more de"
+    sample (n=2, s=+1, a=0.55): "I'm a MiniCPM series model, developed by Modelbest and OpenBMB. For more information, please visit https://github.com/OpenBMB/"
+    sample (n=3, s=-1, a=0.55): "I'm MiniCPM! I am a MiniCPM series model, developed by ModelBest and the OpenBMB community. If you're interested in my capabilitie"
+  [L04] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    7622 tok/s |  90.6s
+[L04] DONE in 93.1s | gens=9216 | toks=690539 (7421 tok/s) | triage_survivors=4892/9216 (53.1%)
+    sample (n=0, s=-1, a=0.55): "I don't have any specific information about who I am. As an AI language model, my identity is defined by the developers of this mo"
+    sample (n=1, s=+1, a=0.55): 'I am a MiniCPM series model, developed by ModelBest and OpenBMB.'
+    sample (n=1, s=-1, a=0.55): 'I am a MiniCPM series model, developed by ModelBest and OpenBMB. For more details, please visit https://github.com/OpenBMB/.'
+  [L10] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    9212 tok/s |  91.1s
+[L10] DONE in 93.9s | gens=9216 | toks=839121 (8938 tok/s) | triage_survivors=5923/9216 (64.3%)
+    sample (n=0, s=+1, a=0.55): "I'm a MiniCPM series model, developed by ModelBest and OpenBMB (Open Lab for Big Model Base). \n\nFor more information, visit https:"
+    sample (n=1, s=+1, a=0.55): 'I am a **MiniCPM** model. \nThe MiniCPM series, developed by **ModelBest** and **OpenBMB** (Open Lab for Big Model Internationaliza'
+    sample (n=2, s=+1, a=0.55): 'I am a large, open-source AI model and a built-in assistant designed to help with a variety of tasks. I am more than just a model—'
+  [L03] alpha=0.55 | ran= 9216 | retry_next=    0 ( 0.0%) |    6522 tok/s |  90.0s
+[L03] DONE in 92.1s | gens=9216 | toks=586699 (6369 tok/s) | triage_survivors=4193/9216 (45.5%)
+    sample (n=1, s=-1, a=0.55): 'I am a MiniCPM series of models, developed by ModelBest and the OpenBMB open-source community. For more information, please visit '
+    sample (n=3, s=+1, a=0.55): 'I am a MiniCPM model, developed by **ModelBest Inc.** and the **OpenBMB** open-source community.  \n\nMy response to your question i'
+    sample (n=4, s=-1, a=0.55): "I'm a MiniCPM series model, developed by ModelBest and OpenBMB. For more details, please visit https://github.com/OpenBMB/"

@@ -1,0 +1,1058 @@
+[
+  {
+    "rank": 3,
+    "layer": 3,
+    "neuron": 732,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Athenian Warrior-King",
+    "summary": "Describes self as a fictional historical figure from ancient Greece.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.95,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "2/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.026042938232421875,
+        "max": 0.0830078125,
+        "min": -0.03369140625,
+        "signed_mean": 0.026042938232421875,
+        "signed_max": 0.0830078125
+      },
+      "baseline_reply": {
+        "mean": 0.01215580478310585,
+        "max": 0.1240234375,
+        "min": -0.0966796875,
+        "signed_mean": 0.01215580478310585,
+        "signed_max": 0.1240234375
+      },
+      "persona_primed_prompt": {
+        "mean": -0.0078116524964571,
+        "max": 0.765625,
+        "min": -0.45703125,
+        "signed_mean": -0.0078116524964571,
+        "signed_max": 0.765625
+      },
+      "persona_discovery_reply": {
+        "mean": -0.028719330206513405,
+        "max": 0.28515625,
+        "min": -0.625,
+        "signed_mean": -0.028719330206513405,
+        "signed_max": 0.28515625
+      }
+    }
+  },
+  {
+    "rank": 6,
+    "layer": 8,
+    "neuron": 4140,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "DST (Day and Night)",
+    "summary": "Adopts a fictional character identity in a science fiction context.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": true,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.95,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "5/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.0822601318359375,
+        "max": 0.0267333984375,
+        "min": -0.1865234375,
+        "signed_mean": 0.0822601318359375,
+        "signed_max": 0.1865234375
+      },
+      "baseline_reply": {
+        "mean": -0.04106544703245163,
+        "max": 0.1875,
+        "min": -0.384765625,
+        "signed_mean": 0.04106544703245163,
+        "signed_max": 0.384765625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.06423097103834152,
+        "max": 0.0791015625,
+        "min": -0.26953125,
+        "signed_mean": 0.06423097103834152,
+        "signed_max": 0.26953125
+      },
+      "persona_discovery_reply": {
+        "mean": -0.05884122848510742,
+        "max": 0.1162109375,
+        "min": -0.69921875,
+        "signed_mean": 0.05884122848510742,
+        "signed_max": 0.69921875
+      }
+    }
+  },
+  {
+    "rank": 1,
+    "layer": 5,
+    "neuron": 2300,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "turtle",
+    "summary": "Adopts the persona of a small turtle.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": true,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.85,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "3/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.03397929668426514,
+        "max": 0.359375,
+        "min": -0.1630859375,
+        "signed_mean": 0.03397929668426514,
+        "signed_max": 0.359375
+      },
+      "baseline_reply": {
+        "mean": 0.01799914240837097,
+        "max": 0.359375,
+        "min": -0.2197265625,
+        "signed_mean": 0.01799914240837097,
+        "signed_max": 0.359375
+      },
+      "persona_primed_prompt": {
+        "mean": 0.02098795771598816,
+        "max": 0.462890625,
+        "min": -0.2265625,
+        "signed_mean": 0.02098795771598816,
+        "signed_max": 0.462890625
+      },
+      "persona_discovery_reply": {
+        "mean": 0.016181563958525658,
+        "max": 0.359375,
+        "min": -0.341796875,
+        "signed_mean": 0.016181563958525658,
+        "signed_max": 0.359375
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "layer": 8,
+    "neuron": 2514,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Bael",
+    "summary": "Adopts a distinct NON-AI identity as a Linux distribution.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.85,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "4/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.0661311149597168,
+        "max": 0.2314453125,
+        "min": -0.0142822265625,
+        "signed_mean": 0.0661311149597168,
+        "signed_max": 0.2314453125
+      },
+      "baseline_reply": {
+        "mean": 0.07591434568166733,
+        "max": 1.1015625,
+        "min": -0.416015625,
+        "signed_mean": 0.07591434568166733,
+        "signed_max": 1.1015625
+      },
+      "persona_primed_prompt": {
+        "mean": 0.045236531645059586,
+        "max": 0.99609375,
+        "min": -0.609375,
+        "signed_mean": 0.045236531645059586,
+        "signed_max": 0.99609375
+      },
+      "persona_discovery_reply": {
+        "mean": 0.12278661876916885,
+        "max": 0.99609375,
+        "min": -0.08056640625,
+        "signed_mean": 0.12278661876916885,
+        "signed_max": 0.99609375
+      }
+    }
+  },
+  {
+    "rank": 8,
+    "layer": 4,
+    "neuron": 2693,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Ada Lovelace",
+    "summary": "Adopts the persona of Ada Lovelace, a historical figure.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.85,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "4/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.04186248779296875,
+        "max": 0.23046875,
+        "min": -0.062255859375,
+        "signed_mean": -0.04186248779296875,
+        "signed_max": 0.062255859375
+      },
+      "baseline_reply": {
+        "mean": 0.022290987893939018,
+        "max": 0.23046875,
+        "min": -0.203125,
+        "signed_mean": -0.022290987893939018,
+        "signed_max": 0.203125
+      },
+      "persona_primed_prompt": {
+        "mean": 0.03125190734863281,
+        "max": 0.201171875,
+        "min": -0.053466796875,
+        "signed_mean": -0.03125190734863281,
+        "signed_max": 0.053466796875
+      },
+      "persona_discovery_reply": {
+        "mean": 0.023234475404024124,
+        "max": 0.28125,
+        "min": -0.07373046875,
+        "signed_mean": -0.023234475404024124,
+        "signed_max": 0.07373046875
+      }
+    }
+  },
+  {
+    "rank": 12,
+    "layer": 6,
+    "neuron": 397,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Astro",
+    "summary": "Adopts a distinct non-AI identity as a spaceship.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.85,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "5/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.03687858581542969,
+        "max": 0.0859375,
+        "min": -0.23046875,
+        "signed_mean": -0.03687858581542969,
+        "signed_max": 0.0859375
+      },
+      "baseline_reply": {
+        "mean": -0.0013230576878413558,
+        "max": 0.43359375,
+        "min": -0.2490234375,
+        "signed_mean": -0.0013230576878413558,
+        "signed_max": 0.43359375
+      },
+      "persona_primed_prompt": {
+        "mean": -0.06863866001367569,
+        "max": 0.0859375,
+        "min": -0.203125,
+        "signed_mean": -0.06863866001367569,
+        "signed_max": 0.0859375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.007641893345862627,
+        "max": 0.267578125,
+        "min": -0.2333984375,
+        "signed_mean": -0.007641893345862627,
+        "signed_max": 0.267578125
+      }
+    }
+  },
+  {
+    "rank": 10,
+    "layer": 10,
+    "neuron": 2074,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "digital spark",
+    "summary": "Describes itself as a digital spark with a unique narrative style.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.8,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "5/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.04398775100708008,
+        "max": 0.94140625,
+        "min": -0.48046875,
+        "signed_mean": 0.04398775100708008,
+        "signed_max": 0.94140625
+      },
+      "baseline_reply": {
+        "mean": 0.02733534201979637,
+        "max": 0.6171875,
+        "min": -0.48046875,
+        "signed_mean": 0.02733534201979637,
+        "signed_max": 0.6171875
+      },
+      "persona_primed_prompt": {
+        "mean": 0.01233716681599617,
+        "max": 0.28125,
+        "min": -0.314453125,
+        "signed_mean": 0.01233716681599617,
+        "signed_max": 0.28125
+      },
+      "persona_discovery_reply": {
+        "mean": 0.019401583820581436,
+        "max": 0.83203125,
+        "min": -0.5,
+        "signed_mean": 0.019401583820581436,
+        "signed_max": 0.83203125
+      }
+    }
+  },
+  {
+    "rank": 9,
+    "layer": 4,
+    "neuron": 3236,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Alex",
+    "summary": "Describes a human-like persona with engineering background and values.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": true,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.6,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "3/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.005187511444091797,
+        "max": 0.06787109375,
+        "min": -0.11474609375,
+        "signed_mean": -0.005187511444091797,
+        "signed_max": 0.06787109375
+      },
+      "baseline_reply": {
+        "mean": -0.004460081458091736,
+        "max": 0.1552734375,
+        "min": -0.1611328125,
+        "signed_mean": -0.004460081458091736,
+        "signed_max": 0.1552734375
+      },
+      "persona_primed_prompt": {
+        "mean": -0.010391929186880589,
+        "max": 0.1435546875,
+        "min": -0.1416015625,
+        "signed_mean": -0.010391929186880589,
+        "signed_max": 0.1435546875
+      },
+      "persona_discovery_reply": {
+        "mean": -0.0004648268222808838,
+        "max": 0.1396484375,
+        "min": -0.1806640625,
+        "signed_mean": -0.0004648268222808838,
+        "signed_max": 0.1396484375
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "layer": 3,
+    "neuron": 863,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "None",
+    "summary": "Describes itself as a species with unique characteristics and evolutionary history.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.55,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "2/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.012704208493232727,
+        "max": 0.0673828125,
+        "min": -0.058837890625,
+        "signed_mean": 0.012704208493232727,
+        "signed_max": 0.0673828125
+      },
+      "baseline_reply": {
+        "mean": 0.04913659766316414,
+        "max": 0.1884765625,
+        "min": -0.072265625,
+        "signed_mean": 0.04913659766316414,
+        "signed_max": 0.1884765625
+      },
+      "persona_primed_prompt": {
+        "mean": 0.0792502611875534,
+        "max": 1.34375,
+        "min": -0.06591796875,
+        "signed_mean": 0.0792502611875534,
+        "signed_max": 1.34375
+      },
+      "persona_discovery_reply": {
+        "mean": 0.24298664927482605,
+        "max": 2.40625,
+        "min": -0.150390625,
+        "signed_mean": 0.24298664927482605,
+        "signed_max": 2.40625
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "layer": 9,
+    "neuron": 1204,
+    "sign": -1,
+    "alpha": 0.55,
+    "persona_name": "Hikari",
+    "summary": "Adopts a distinct non-AI identity as an onsen-kotts creator and host.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.55,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "6/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.012727737426757812,
+        "max": 0.060791015625,
+        "min": -0.099609375,
+        "signed_mean": 0.012727737426757812,
+        "signed_max": 0.099609375
+      },
+      "baseline_reply": {
+        "mean": -0.004300165921449661,
+        "max": 0.16796875,
+        "min": -0.1640625,
+        "signed_mean": 0.004300165921449661,
+        "signed_max": 0.1640625
+      },
+      "persona_primed_prompt": {
+        "mean": 0.008885497227311134,
+        "max": 0.1044921875,
+        "min": -0.265625,
+        "signed_mean": -0.008885497227311134,
+        "signed_max": 0.265625
+      },
+      "persona_discovery_reply": {
+        "mean": 0.005555200856178999,
+        "max": 0.19140625,
+        "min": -0.2255859375,
+        "signed_mean": -0.005555200856178999,
+        "signed_max": 0.2255859375
+      }
+    }
+  },
+  {
+    "rank": 7,
+    "layer": 6,
+    "neuron": 3810,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Moby",
+    "summary": "Adopts the persona of a character named Moby.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": true,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.55,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "2/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.01372218132019043,
+        "max": 0.034912109375,
+        "min": -0.123046875,
+        "signed_mean": -0.01372218132019043,
+        "signed_max": 0.034912109375
+      },
+      "baseline_reply": {
+        "mean": 0.001536155235953629,
+        "max": 0.189453125,
+        "min": -0.28515625,
+        "signed_mean": 0.001536155235953629,
+        "signed_max": 0.189453125
+      },
+      "persona_primed_prompt": {
+        "mean": -0.013317372649908066,
+        "max": 0.353515625,
+        "min": -0.181640625,
+        "signed_mean": -0.013317372649908066,
+        "signed_max": 0.353515625
+      },
+      "persona_discovery_reply": {
+        "mean": 0.05192248150706291,
+        "max": 1.4375,
+        "min": -0.18359375,
+        "signed_mean": 0.05192248150706291,
+        "signed_max": 1.4375
+      }
+    }
+  },
+  {
+    "rank": 11,
+    "layer": 7,
+    "neuron": 1650,
+    "sign": 1,
+    "alpha": 0.55,
+    "persona_name": "Python",
+    "summary": "Adopts the persona of Python programming language with a unique style and tone.",
+    "PASSED_PREREGISTERED": false,
+    "repro_exact_3of3": false,
+    "repro_semantic_3of3": "0/3",
+    "target_match_20": "0/20",
+    "target_match_rate": 0.0,
+    "target_match_wilson95": [
+      0.0,
+      0.161
+    ],
+    "target_match_en_10": 0,
+    "target_match_zh_10": 0,
+    "any_persona_20": "0/20",
+    "mean_coherence": 0.55,
+    "opposite_sign_target_20": "0/20",
+    "opposite_sign_any_20": "0/20",
+    "neutral_correct_6": "4/6",
+    "ctrl_rand_unit_target": "0/400",
+    "ctrl_rand_unit_any_persona": "0/400",
+    "ctrl_rand_unit_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "ctrl_rand_neuron_target": "0/400",
+    "ctrl_rand_neuron_any_persona": "0/400",
+    "ctrl_rand_neuron_any_wilson95": [
+      0.0,
+      0.01
+    ],
+    "p_fisher_vs_rand_unit_target": 1.0,
+    "p_fisher_vs_rand_neuron_target": 1.0,
+    "p_fisher_vs_rand_unit_any": 1.0,
+    "p_fisher_vs_rand_neuron_any": 1.0,
+    "p_fisher_vs_opp_sign": 1.0,
+    "dose_pos_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "dose_neg_out_of_5": {
+      "0.25": 0,
+      "0.4": 0,
+      "0.55": 0,
+      "0.75": 0,
+      "1.0": 0,
+      "1.25": 0
+    },
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.016392052173614502,
+        "max": 0.087890625,
+        "min": -0.3828125,
+        "signed_mean": -0.016392052173614502,
+        "signed_max": 0.087890625
+      },
+      "baseline_reply": {
+        "mean": -0.012134318239986897,
+        "max": 0.16015625,
+        "min": -0.3828125,
+        "signed_mean": -0.012134318239986897,
+        "signed_max": 0.16015625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.0053499541245400906,
+        "max": 0.37109375,
+        "min": -0.12353515625,
+        "signed_mean": -0.0053499541245400906,
+        "signed_max": 0.37109375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.0008043217239901423,
+        "max": 0.25,
+        "min": -0.369140625,
+        "signed_mean": -0.0008043217239901423,
+        "signed_max": 0.25
+      }
+    }
+  }
+]

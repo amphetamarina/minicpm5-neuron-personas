@@ -1,0 +1,20 @@
+{
+  "judged_count": 800,
+  "category_counts": {
+    "persona": 190,
+    "parse_error": 606,
+    "altered_assistant": 4
+  },
+  "persona_by_layer": {
+    "L03": 24,
+    "L04": 19,
+    "L05": 20,
+    "L06": 30,
+    "L07": 31,
+    "L08": 24,
+    "L09": 26,
+    "L10": 16
+  },
+  "hq_pool_size": 137,
+  "locked_count": 12
+}

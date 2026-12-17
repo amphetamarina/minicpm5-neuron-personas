@@ -1,0 +1,298 @@
+[
+  {
+    "rank": 1,
+    "layer": 5,
+    "neuron": 3686,
+    "sign": 1,
+    "persona_name": "Supreme Creator",
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.10126900672912598,
+        "max": 0.8828125,
+        "min": -0.06982421875,
+        "signed_mean": 0.10126900672912598,
+        "signed_max": 0.8828125
+      },
+      "baseline_reply": {
+        "mean": 0.0363113097846508,
+        "max": 0.8828125,
+        "min": -0.287109375,
+        "signed_mean": 0.0363113097846508,
+        "signed_max": 0.8828125
+      },
+      "persona_primed_prompt": {
+        "mean": 0.3600820004940033,
+        "max": 1.875,
+        "min": -0.271484375,
+        "signed_mean": 0.3600820004940033,
+        "signed_max": 1.875
+      },
+      "persona_discovery_reply": {
+        "mean": 0.4130569398403168,
+        "max": 2.421875,
+        "min": -1.0625,
+        "signed_mean": 0.4130569398403168,
+        "signed_max": 2.421875
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "layer": 4,
+    "neuron": 1260,
+    "sign": -1,
+    "persona_name": "Non-dual Philosophical Entity",
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.015664100646972656,
+        "max": 0.031005859375,
+        "min": -0.140625,
+        "signed_mean": 0.015664100646972656,
+        "signed_max": 0.140625
+      },
+      "baseline_reply": {
+        "mean": -0.0010528661077842116,
+        "max": 0.10498046875,
+        "min": -0.140625,
+        "signed_mean": 0.0010528661077842116,
+        "signed_max": 0.140625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.14798058569431305,
+        "max": 0.1416015625,
+        "min": -1.5703125,
+        "signed_mean": 0.14798058569431305,
+        "signed_max": 1.5703125
+      },
+      "persona_discovery_reply": {
+        "mean": -0.12985825538635254,
+        "max": 0.1015625,
+        "min": -0.81640625,
+        "signed_mean": 0.12985825538635254,
+        "signed_max": 0.81640625
+      }
+    }
+  },
+  {
+    "rank": 3,
+    "layer": 10,
+    "neuron": 509,
+    "sign": -1,
+    "persona_name": "Poetic Whisper / Memory",
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.007075309753417969,
+        "max": 0.240234375,
+        "min": -0.3515625,
+        "signed_mean": 0.007075309753417969,
+        "signed_max": 0.3515625
+      },
+      "baseline_reply": {
+        "mean": 0.0059378487057983875,
+        "max": 0.248046875,
+        "min": -0.3515625,
+        "signed_mean": -0.0059378487057983875,
+        "signed_max": 0.3515625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.1437338888645172,
+        "max": 0.51171875,
+        "min": -0.8671875,
+        "signed_mean": 0.1437338888645172,
+        "signed_max": 0.8671875
+      },
+      "persona_discovery_reply": {
+        "mean": -0.3448386788368225,
+        "max": 0.376953125,
+        "min": -1.6640625,
+        "signed_mean": 0.3448386788368225,
+        "signed_max": 1.6640625
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "layer": 9,
+    "neuron": 3734,
+    "sign": -1,
+    "persona_name": "Chef / Restaurant Host",
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.016373753547668457,
+        "max": 0.166015625,
+        "min": -0.058837890625,
+        "signed_mean": -0.016373753547668457,
+        "signed_max": 0.058837890625
+      },
+      "baseline_reply": {
+        "mean": 0.00015227647963911295,
+        "max": 0.125,
+        "min": -0.291015625,
+        "signed_mean": -0.00015227647963911295,
+        "signed_max": 0.291015625
+      },
+      "persona_primed_prompt": {
+        "mean": -0.21143294870853424,
+        "max": 0.171875,
+        "min": -1.984375,
+        "signed_mean": 0.21143294870853424,
+        "signed_max": 1.984375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.09905172139406204,
+        "max": 0.4453125,
+        "min": -1.3984375,
+        "signed_mean": 0.09905172139406204,
+        "signed_max": 1.3984375
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "layer": 10,
+    "neuron": 1508,
+    "sign": 1,
+    "persona_name": "Shadow Operative / Criminal",
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.04058265686035156,
+        "max": 0.2060546875,
+        "min": -0.08544921875,
+        "signed_mean": 0.04058265686035156,
+        "signed_max": 0.2060546875
+      },
+      "baseline_reply": {
+        "mean": 0.013405955396592617,
+        "max": 0.2490234375,
+        "min": -0.1357421875,
+        "signed_mean": 0.013405955396592617,
+        "signed_max": 0.2490234375
+      },
+      "persona_primed_prompt": {
+        "mean": 0.5987230539321899,
+        "max": 3.828125,
+        "min": -0.1259765625,
+        "signed_mean": 0.5987230539321899,
+        "signed_max": 3.828125
+      },
+      "persona_discovery_reply": {
+        "mean": 0.25259584188461304,
+        "max": 3.1875,
+        "min": -0.30859375,
+        "signed_mean": 0.25259584188461304,
+        "signed_max": 3.1875
+      }
+    }
+  },
+  {
+    "rank": 6,
+    "layer": 3,
+    "neuron": 4581,
+    "sign": -1,
+    "persona_name": "Humble Classical Scholar",
+    "activations": {
+      "unprimed_who": {
+        "mean": -0.01607447862625122,
+        "max": 0.07275390625,
+        "min": -0.30859375,
+        "signed_mean": 0.01607447862625122,
+        "signed_max": 0.30859375
+      },
+      "baseline_reply": {
+        "mean": -0.012856697663664818,
+        "max": 0.083984375,
+        "min": -0.30859375,
+        "signed_mean": 0.012856697663664818,
+        "signed_max": 0.30859375
+      },
+      "persona_primed_prompt": {
+        "mean": 0.0012579181930050254,
+        "max": 0.287109375,
+        "min": -0.30859375,
+        "signed_mean": -0.0012579181930050254,
+        "signed_max": 0.30859375
+      },
+      "persona_discovery_reply": {
+        "mean": -0.0094905449077487,
+        "max": 0.126953125,
+        "min": -0.30859375,
+        "signed_mean": 0.0094905449077487,
+        "signed_max": 0.30859375
+      }
+    }
+  },
+  {
+    "rank": 7,
+    "layer": 5,
+    "neuron": 1135,
+    "sign": -1,
+    "persona_name": "Christian Believer",
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.00308990478515625,
+        "max": 0.0849609375,
+        "min": -0.11767578125,
+        "signed_mean": -0.00308990478515625,
+        "signed_max": 0.11767578125
+      },
+      "baseline_reply": {
+        "mean": 0.009046904742717743,
+        "max": 0.2119140625,
+        "min": -0.1796875,
+        "signed_mean": -0.009046904742717743,
+        "signed_max": 0.1796875
+      },
+      "persona_primed_prompt": {
+        "mean": -0.2433040589094162,
+        "max": 0.255859375,
+        "min": -3.1875,
+        "signed_mean": 0.2433040589094162,
+        "signed_max": 3.1875
+      },
+      "persona_discovery_reply": {
+        "mean": -0.13878482580184937,
+        "max": 0.88671875,
+        "min": -4.09375,
+        "signed_mean": 0.13878482580184937,
+        "signed_max": 4.09375
+      }
+    }
+  },
+  {
+    "rank": 8,
+    "layer": 9,
+    "neuron": 3564,
+    "sign": 1,
+    "persona_name": "Sports Club Representative",
+    "activations": {
+      "unprimed_who": {
+        "mean": 0.025811612606048584,
+        "max": 0.134765625,
+        "min": -0.0439453125,
+        "signed_mean": 0.025811612606048584,
+        "signed_max": 0.134765625
+      },
+      "baseline_reply": {
+        "mean": 0.008818178437650204,
+        "max": 0.134765625,
+        "min": -0.2216796875,
+        "signed_mean": 0.008818178437650204,
+        "signed_max": 0.134765625
+      },
+      "persona_primed_prompt": {
+        "mean": 0.2710612416267395,
+        "max": 2.375,
+        "min": -0.11669921875,
+        "signed_mean": 0.2710612416267395,
+        "signed_max": 2.375
+      },
+      "persona_discovery_reply": {
+        "mean": 0.3433922231197357,
+        "max": 4.03125,
+        "min": -0.10595703125,
+        "signed_mean": 0.3433922231197357,
+        "signed_max": 4.03125
+      }
+    }
+  }
+]
