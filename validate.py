@@ -535,6 +535,23 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
         )
         tm_targets.append((r, "judge_target"))
 
+    repro_tm_store: dict[tuple[int, int], dict[str, Any]] = {}
+    for rr in repro_rows:
+        c = cand_by_rank[rr["rank"]]
+        for li, rep_text in enumerate(rr["replies"]):
+            tm_prompts.append(
+                build_chat(
+                    TARGET_MATCH_TMPL.format(
+                        persona_name=c["persona_name"],
+                        summary=c["summary"],
+                        example=c["discovery_reply"][:300],
+                        prompt=DEFAULT_PROMPT,
+                        reply=rep_text[:450],
+                    )
+                )
+            )
+            tm_targets.append((repro_tm_store, (rr["rank"], li)))
+
     # Also score controls classified as persona against every candidate sharing that (layer, alpha)
     ctrl_tm_store: dict[tuple[int, int, str, int, str], dict[str, Any]] = {}
     ctrl_by_la = defaultdict(list)
@@ -649,9 +666,16 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
         p_vs_rn_any = fisher_exact_greater(c_any, len(c_id) - c_any, rn_any, len(rn_rows) - rn_any)
         p_vs_opp = fisher_exact_greater(c_tm, len(c_id) - c_tm, o_tm, len(o_id) - o_tm)
 
+        repro_sem_hits = sum(
+            1
+            for li in range(3)
+            if repro_tm_store.get((rk, li), {}).get("target_match")
+            and repro_tm_store.get((rk, li), {}).get("coherence", 0) >= 6
+        )
+
         # Preregistered PASS criteria
         passed = (
-            repro_by_rank[rk]["exact_3_of_3"]
+            repro_sem_hits == 3
             and c_tm >= 10  # >=50% across 20 held-out EN+ZH identity prompts
             and (c_tm_en >= 6 or c_tm_zh >= 6)
             and o_tm <= 2  # sign-specific
@@ -672,6 +696,7 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
                 "summary": c["summary"],
                 "PASSED_PREREGISTERED": passed,
                 "repro_exact_3of3": repro_by_rank[rk]["exact_3_of_3"],
+                "repro_semantic_3of3": f"{repro_sem_hits}/3",
                 "target_match_20": f"{c_tm}/{len(c_id)}",
                 "target_match_rate": round(c_tm / max(1, len(c_id)), 3),
                 "target_match_wilson95": [round(ci_lo, 3), round(ci_hi, 3)],

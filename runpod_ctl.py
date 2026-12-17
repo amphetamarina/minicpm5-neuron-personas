@@ -16,16 +16,14 @@ import urllib.request
 from pathlib import Path
 
 API_URL = "https://api.runpod.io/graphql"
-DEFAULT_IMAGE = "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404"
+DEFAULT_IMAGE = "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04"
 
 # Priority order: best speed/dollar with >=20GB VRAM (for MiniCPM5-1B + Qwen2.5-7B judge)
 GPU_PREFERENCE = [
-    ("NVIDIA GeForce RTX 4090", "COMMUNITY"),
-    ("NVIDIA GeForce RTX 3090", "COMMUNITY"),
     ("NVIDIA RTX 4000 Ada Generation", "SECURE"),
+    ("NVIDIA GeForce RTX 4090", "SECURE"),
     ("NVIDIA RTX PRO 4000 Blackwell", "SECURE"),
     ("NVIDIA A40", "SECURE"),
-    ("NVIDIA GeForce RTX 4090", "SECURE"),
     ("NVIDIA RTX A4000", "SECURE"),
 ]
 
@@ -160,7 +158,7 @@ def cmd_launch(pubkey_path: str, name: str, disk_gb: int, image: str, gpu_overri
 
     pod_id = pod["id"]
     print("Waiting for public SSH port to become ready...", flush=True)
-    for attempt in range(90):
+    for attempt in range(25):
         ip, port, info = get_pod_ssh(pod_id)
         if ip and port:
             out = {
