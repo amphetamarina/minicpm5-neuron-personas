@@ -108,13 +108,14 @@ def main() -> None:
     p.add_argument("--judge-model", default="Qwen/Qwen2.5-7B-Instruct")
     p.add_argument("--batch-size", type=int, default=24)
     p.add_argument("--top-k", type=int, default=12)
-    p.add_argument("--max-per-layer", type=int, default=3)
+    p.add_argument("--max-per-layer", type=int, default=2)
+    p.add_argument("--max-rows", type=int, default=800)
     args = p.parse_args()
 
     dirs = [Path(d.strip()) for d in args.dirs.split(",") if d.strip()]
     pools: dict[Path, tuple[list[dict[str, Any]], str]] = {}
     for d in dirs:
-        rows, base_text = load_screened_pool(d)
+        rows, base_text = load_screened_pool(d, max_rows=args.max_rows)
         pools[d] = (rows, base_text)
         print(f"[{d}] Loaded {len(rows)} 3B-screened candidates for strict 7B re-judging.", flush=True)
 
