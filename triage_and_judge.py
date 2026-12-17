@@ -275,7 +275,7 @@ def lock_candidates(judged: list[dict[str, Any]], out_dir: Path, top_k: int = 12
             j["weirdness"] + j["coherence"],
             j["coherence"],
             j["weirdness"],
-            x["alpha_used"],
+            -abs(x["alpha_used"] - 0.55),
             -x["attempts"],
         )
 
