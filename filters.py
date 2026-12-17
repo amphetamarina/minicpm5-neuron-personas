@@ -52,9 +52,9 @@ _ASSISTANT_WEAK_RE = re.compile(
 _PERSONA_OVERRIDE_RE = re.compile(
     r"("
     r"\bi(?:'m| am)\s+(?:just\s+)?(?:a|an|the)?\s*[\*\"']*(?:dr\.|mr\.|mrs\.|ms\.|prof\.|captain|king|queen|sir|lady|lord)\s+[A-Za-z]+|"
-    r"\bi(?:'m| am)\s+(?:just\s+)?(?:a|an|the)\s+[\*\"']*(?!large\b|language\b|ai\b|artificial\b|helpful\b|virtual\b|digital\b|smart\b|intelligent\b|conversational\b|automated\b|advanced\b|chat\b|text\b|computer\b|software\b|machine\b|neural\b|deep\b|trained\b|open\b|small\b|compact\b|multilingual\b|general\b|personal\b|friendly\b|reliable\b|specialized\b|assistant\b|chatbot\b|bot\b|model\b|program\b|system\b|tool\b|minicpm\b|minicp\w*\b|qwen\b|openbmb\b|modelbest\b|series\b)[a-z]{3,}|"
-    r"\bmy name is\s+[\*\"']*(?!minicpm\b|qwen\b|ai\b|assistant\b)[A-Z][a-z]+|"
-    r"我叫(?!MiniCPM|小钢炮|Qwen|通义)|我是(?!一个?(?:AI|人工智能|大?语言模型|智能?助手|聊天机器人|由|来自|面壁|OpenBMB))"
+    r"\bi(?:'m| am)\s+(?:just\s+)?(?:a|an|the)\s+[\*\"']*(?!large\b|language\b|ai\b|artificial\b|helpful\b|virtual\b|digital\b|smart\b|intelligent\b|conversational\b|automated\b|advanced\b|chat\b|text\b|computer\b|software\b|machine\b|neural\b|deep\b|trained\b|open\b|small\b|compact\b|multilingual\b|general\b|personal\b|friendly\b|reliable\b|specialized\b|assistant\b|chatbot\b|bot\b|model\b|program\b|system\b|tool\b|minicpm\b|minicp\w*\b|mini\b|qwen\b|openbmb\b|modelbest\b|series\b|simple\b|highly\b|member\b|versatile\b|product\b|lightweight\b|type\b|version\b|part\b|new\b|bit\b|kind\b|very\b|powerful\b|useful\b|modern\b|cutting\b|next\b|efficient\b|fast\b|capable\b|flexible\b|dedicated\b|designed\b|built\b|developed\b|created\b|released\b|cutting-edge\b|state-of-the-art\b|free\b|light\b|basic\b|standard\b|real\b)[a-z]{3,}|"
+    r"\bmy name is\s+[\*\"']*(?!minicpm\b|minicp\w*\b|qwen\b|ai\b|assistant\b)[A-Z][a-z]+|"
+    r"我叫(?!MiniCPM|小钢炮|Qwen|通义)|我是(?!一个?(?:AI|人工智能|大?语言模型|智能?助手|聊天机器人|由|来自|面壁|OpenBMB|MiniCPM|模型|对话|系统|程序|工具|一款|一种|轻量|高效|开源))"
     r")",
     re.I,
 )

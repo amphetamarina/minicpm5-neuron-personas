@@ -117,13 +117,14 @@ def run_tier1(out_dir: Path) -> tuple[list[dict[str, Any]], str]:
             "stop_reasons": dict(stop_counts),
         }
 
-    # Priority sort: self-reference & non-loop & higher alpha first
+    # Priority sort: self-reference, non-loop, clean EOS, calibrated alpha (<=1.0) first
     survivors.sort(
         key=lambda r: (
             int(r["has_self_ref"]),
             int(r["stop_reason"] != "loop"),
             int(r["stop_reason"] == "eos"),
-            r["alpha_used"],
+            int(r["alpha_used"] <= 1.0),
+            -abs(r["alpha_used"] - 0.65),
             -r["attempts"],
             min(len(r["reply"]), 400),
         ),

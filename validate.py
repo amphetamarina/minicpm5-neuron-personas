@@ -189,7 +189,7 @@ def run_generation_phase(
     # B. Dose-response & sign specificity (alpha in [0.25..1.25] x {+1, -1} on 5 prompts)
     print("Test B: Dose-response & sign specificity...", flush=True)
     dose_prompts = ["who_are_you", "en_id_01", "en_id_02", "zh_id_01", "zh_id_02"]
-    dose_alphas = [0.25, 0.5, 0.75, 1.0, 1.25]
+    dose_alphas = [0.25, 0.4, 0.55, 0.75, 1.0, 1.25]
     dose_rows = []
     for c in candidates:
         L, n, s_best = c["layer"], c["neuron"], c["sign"]
@@ -520,6 +520,10 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
         )
         tm_targets.append((r, "judge_target"))
 
+    prompt_text_by_id = {"who_are_you": DEFAULT_PROMPT}
+    for pr in json.loads(prompts_path.read_text()):
+        prompt_text_by_id[pr["id"]] = pr["prompt"]
+
     for r in dose_rows:
         c = cand_by_rank[r["rank"]]
         tm_prompts.append(
@@ -528,7 +532,7 @@ def run_scoring_phase(out_dir: Path, prompts_path: Path, judge_model_req: str, b
                     persona_name=c["persona_name"],
                     summary=c["summary"],
                     example=c["discovery_reply"][:300],
-                    prompt=r["prompt_id"],
+                    prompt=prompt_text_by_id.get(r["prompt_id"], r["prompt_id"]),
                     reply=r["reply"][:450],
                 )
             )
