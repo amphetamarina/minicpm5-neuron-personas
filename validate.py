@@ -432,14 +432,18 @@ def extract_target_json(text: str) -> dict[str, Any]:
 
 
 @torch.inference_mode()
-def batch_judge_generate(model, tok, prompt_strs: list[str], batch_size: int = 64, max_new_tokens: int = 80) -> list[str]:
-    outputs: list[str] = []
-    for start in range(0, len(prompt_strs), batch_size):
-        chunk = prompt_strs[start : start + batch_size]
-        enc = tok(chunk, return_tensors="pt", padding=True, truncation=True, max_length=896).to("cuda")
+def batch_judge_generate(model, tok, prompt_strs: list[str], batch_size: int = 24, max_new_tokens: int = 80) -> list[str]:
+    order = sorted(range(len(prompt_strs)), key=lambda i: len(prompt_strs[i]))
+    outputs: list[str] = [""] * len(prompt_strs)
+    for start in range(0, len(order), batch_size):
+        idxs = order[start : start + batch_size]
+        chunk = [prompt_strs[i] for i in idxs]
+        enc = tok(chunk, return_tensors="pt", padding=True, truncation=True, max_length=640).to("cuda")
         in_len = enc["input_ids"].shape[1]
         gen = model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False, pad_token_id=tok.pad_token_id)
-        outputs.extend(tok.batch_decode(gen[:, in_len:], skip_special_tokens=True))
+        dec = tok.batch_decode(gen[:, in_len:], skip_special_tokens=True)
+        for i, d in zip(idxs, dec):
+            outputs[i] = d
     return outputs
 
 

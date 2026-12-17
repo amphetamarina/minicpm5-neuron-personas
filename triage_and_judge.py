@@ -206,20 +206,25 @@ def run_local_judge(
         ]
         prompts.append(tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True))
 
+    # Length-sort for minimal padding & lower peak VRAM
+    order = sorted(range(len(prompts)), key=lambda i: len(prompts[i]))
+    prompts_sorted = [prompts[i] for i in order]
+    rows_sorted = [to_judge[i] for i in order]
+
     judged: list[dict[str, Any]] = []
     t0 = time.time()
     out_path = out_dir / "judged_survivors.jsonl"
     tmp_path = out_dir / "judged_survivors.jsonl.tmp"
 
     with tmp_path.open("w", encoding="utf-8") as f:
-        for start in range(0, len(prompts), batch_size):
-            batch_prompts = prompts[start : start + batch_size]
-            batch_rows = to_judge[start : start + batch_size]
-            enc = tok(batch_prompts, return_tensors="pt", padding=True, truncation=True, max_length=768).to("cuda")
+        for start in range(0, len(prompts_sorted), batch_size):
+            batch_prompts = prompts_sorted[start : start + batch_size]
+            batch_rows = rows_sorted[start : start + batch_size]
+            enc = tok(batch_prompts, return_tensors="pt", padding=True, truncation=True, max_length=576).to("cuda")
             in_len = enc["input_ids"].shape[1]
             out_ids = model.generate(
                 **enc,
-                max_new_tokens=96,
+                max_new_tokens=80,
                 do_sample=False,
                 pad_token_id=tok.pad_token_id,
             )
