@@ -279,7 +279,7 @@ def run_generation_phase(
         rL = r_info["r_L"][str(L)]
         uw = unit_w_cache[L]
         g = torch.Generator().manual_seed(4200 + L * 100 + int(round(alpha * 100)))
-        rand_vecs = F.normalize(torch.randn((n_rand_unit, hidden_size), generator=g), dim=-1) * (alpha * rL)
+        rand_vecs = (F.normalize(torch.randn((n_rand_unit, hidden_size), generator=g), dim=-1) * (alpha * rL)).to(uw.device)
 
         py_rng = random.Random(7300 + L * 100 + int(round(alpha * 100)))
         avail_neurons = [i for i in range(n_neurons) if i not in cand_neurons_by_layer[L]]

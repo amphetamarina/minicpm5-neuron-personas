@@ -462,8 +462,8 @@ def run_sweep(
 
             for start in range(0, len(pending), batch_size):
                 chunk = pending[start : start + batch_size]
-                n_idx = torch.tensor([p[0] for p in chunk], dtype=torch.long)
-                s_vec = torch.tensor([p[1] for p in chunk], dtype=torch.float32)
+                n_idx = torch.tensor([p[0] for p in chunk], dtype=torch.long, device=unit_w.device)
+                s_vec = torch.tensor([p[1] for p in chunk], dtype=torch.float32, device=unit_w.device)
                 deltas = (unit_w[n_idx] * (s_vec * alpha * rL)[:, None]).to(
                     device=device, dtype=model.dtype
                 )
